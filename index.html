@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nwabah Events and Kitchen - Premium catering, custom cakes, and event decoration in Umlazi, KwaZulu-Natal. Serving Durban for 10+ years.">
+<meta name="keywords" content="catering Umlazi, cakes Durban, events KwaZulu-Natal, chicken dust, braai catering, wedding catering, Nwabah">
+<meta property="og:title" content="Nwabah Events & Kitchen | Catering · Cakes · Events">
+<meta property="og:description" content="Delicious Food. Beautiful Events. Memorable Celebrations. Based in Umlazi D Section, KZN.">
+<title>Nwabah Events & Kitchen | Catering · Cakes · Events · Umlazi KZN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root {
+  --earth:    oklch(30% 0.055 38);
+  --earth-lt: oklch(40% 0.065 38);
+  --gold:     oklch(64% 0.115 72);
+  --gold-lt:  oklch(74% 0.13  72);
+  --ember:    oklch(52% 0.175 30);
+  --ember-lt: oklch(60% 0.19  30);
+  --cream:    oklch(96% 0.014 72);
+  --cream-dk: oklch(90% 0.018 60);
+  --charcoal: oklch(20% 0.012 40);
+  --text:     oklch(26% 0.018 40);
+  --text-lt:  oklch(52% 0.016 40);
+  --surface:  oklch(98% 0.007 70);
+  --white:    oklch(99% 0.004 70);
+  --font-d: 'Cormorant Garamond', Georgia, serif;
+  --font-b: 'DM Sans', system-ui, sans-serif;
+  --font-i: 'Bebas Neue', Impact, sans-serif;
+  --ease-out:   cubic-bezier(0.23,1,0.32,1);
+  --ease-io:    cubic-bezier(0.77,0,0.175,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--font-b);color:var(--text);background:var(--surface);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block;object-fit:cover}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font-family:inherit;border:none;background:none}
+ul{list-style:none}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:200;display:flex;align-items:center;justify-content:space-between;padding:1rem 2rem;transition:background .3s var(--ease-out),backdrop-filter .3s}
+.nav.scrolled{background:oklch(18% .015 40 / .96);backdrop-filter:blur(14px);box-shadow:0 1px 0 oklch(100% 0 0 / .06)}
+.nav-logo{display:flex;align-items:center;gap:.75rem;cursor:pointer}
+.nav-logo img{height:46px;width:46px;object-fit:contain;filter:brightness(0) invert(1);border-radius:5px}
+.nav-logo .brand{font-family:var(--font-d);font-size:1.1rem;font-weight:600;color:var(--white);line-height:1.15;letter-spacing:.02em;display:block}
+.nav-logo .sub{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600;display:block}
+.nav-links{display:flex;gap:.15rem;align-items:center}
+.nav-links a{color:oklch(90% .01 70);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;font-weight:500;padding:.42rem .8rem;border-radius:4px;transition:color .2s,background .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--gold)}
+.nav-links a.cta-btn{background:var(--ember);color:var(--white) !important;padding:.5rem 1.1rem !important}
+.nav-links a.cta-btn:hover{background:var(--ember-lt) !important}
+.hamburger{display:none;flex-direction:column;gap:5px;padding:6px}
+.hamburger span{display:block;height:2px;width:24px;background:var(--white);border-radius:2px;transition:transform .25s var(--ease-out),opacity .2s}
+.mob-menu{display:none;position:fixed;inset:0;z-index:190;background:var(--charcoal);flex-direction:column;align-items:center;justify-content:center;gap:.4rem;opacity:0;pointer-events:none;transition:opacity .3s var(--ease-out)}
+.mob-menu.open{opacity:1;pointer-events:all}
+.mob-menu a{font-family:var(--font-d);font-size:2.2rem;color:var(--cream);padding:.4rem;transition:color .2s}
+.mob-menu a:hover{color:var(--gold)}
+.mob-cta{margin-top:.75rem;background:var(--ember) !important;color:var(--white) !important;padding:.7rem 2.5rem;border-radius:4px;font-size:.95rem !important;font-family:var(--font-b) !important;letter-spacing:.1em;text-transform:uppercase}
+
+/* PAGES */
+.page{display:none}.page.active{display:block}
+
+/* HERO */
+.hero{position:relative;height:100svh;min-height:600px;display:flex;align-items:flex-end;overflow:hidden;background:var(--charcoal)}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity 1.2s var(--ease-io)}
+.hero-slide.on{opacity:1}
+.hero-slide img{width:100%;height:100%;transform:scale(1.06);transition:transform 8s linear}
+.hero-slide.on img{transform:scale(1)}
+.hero-ov{position:absolute;inset:0;background:linear-gradient(to top,oklch(13% .04 38/.93) 0%,oklch(13% .04 38/.5) 38%,oklch(13% .04 38/.18) 68%,transparent 100%)}
+.hero-content{position:relative;z-index:2;padding:0 2rem 5rem;max-width:880px}
+.hero-eyebrow{font-size:.74rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:1rem;opacity:0;animation:slideUp .8s var(--ease-out) .3s forwards}
+.hero-title{font-family:var(--font-d);font-size:clamp(2.8rem,7vw,5.5rem);font-weight:300;color:var(--white);line-height:1.05;letter-spacing:-.01em;margin-bottom:1.2rem;opacity:0;animation:slideUp .8s var(--ease-out) .5s forwards}
+.hero-title em{font-style:italic;font-weight:400;color:var(--gold-lt)}
+.hero-tag{font-size:clamp(.95rem,2vw,1.15rem);color:oklch(84% .012 70);line-height:1.65;max-width:54ch;margin-bottom:2.5rem;opacity:0;animation:slideUp .8s var(--ease-out) .7s forwards}
+.hero-btns{display:flex;flex-wrap:wrap;gap:.7rem;opacity:0;animation:slideUp .8s var(--ease-out) .9s forwards}
+.hero-dots{position:absolute;bottom:2.5rem;right:2rem;z-index:3;display:flex;gap:.5rem}
+.hero-dot{width:6px;height:6px;border-radius:50%;background:oklch(78% 0 0/.4);cursor:pointer;transition:background .3s,transform .3s;border:none}
+.hero-dot.on{background:var(--gold);transform:scale(1.4)}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.65rem;font-size:.8rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;border-radius:3px;transition:transform .15s,box-shadow .2s,background .2s;white-space:nowrap;cursor:pointer;border:none;font-family:var(--font-b)}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--ember);color:var(--white);box-shadow:0 4px 18px oklch(52% .175 30/.32)}
+.btn-red:hover{background:var(--ember-lt);box-shadow:0 6px 24px oklch(52% .175 30/.42)}
+.btn-gold{background:var(--gold);color:var(--charcoal);box-shadow:0 4px 18px oklch(64% .115 72/.28)}
+.btn-gold:hover{background:var(--gold-lt)}
+.btn-out{background:transparent;color:var(--white);border:1.5px solid oklch(78% 0 0/.45)}
+.btn-out:hover{border-color:var(--gold);color:var(--gold)}
+.btn-out-dk{background:transparent;color:var(--earth);border:1.5px solid var(--earth-lt)}
+.btn-out-dk:hover{background:var(--earth);color:var(--white)}
+.btn-wa{background:#25D366;color:#fff;box-shadow:0 4px 18px #25d36638}
+.btn-wa:hover{background:#1eb855}
+
+/* SECTIONS */
+.sec{padding:6rem 2rem}.sec-sm{padding:3.5rem 2rem}
+.sec-dark{background:var(--charcoal);color:var(--cream)}
+.sec-earth{background:var(--earth);color:var(--cream)}
+.sec-cream{background:var(--cream)}
+.wrap{max-width:1200px;margin:0 auto}
+.wrap-wide{max-width:1400px;margin:0 auto}
+.wrap-narrow{max-width:800px;margin:0 auto}
+.lbl{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.6rem}
+.lbl-dark{color:var(--ember-lt)}
+.hdg{font-family:var(--font-d);font-size:clamp(1.9rem,4vw,3rem);font-weight:400;line-height:1.15;letter-spacing:-.01em;margin-bottom:1.1rem}
+.hdg em{font-style:italic}
+.desc{font-size:.97rem;line-height:1.78;color:var(--text-lt);max-width:58ch}
+.sec-head{margin-bottom:3.2rem}.sec-head.c{text-align:center}.sec-head.c .desc{margin:0 auto}
+
+/* MARQUEE STRIP */
+.strip{background:var(--ember);padding:.85rem 2rem;overflow:hidden}
+.strip-inner{display:flex;gap:4rem;white-space:nowrap;animation:marquee 18s linear infinite;width:max-content}
+.s-item{display:flex;align-items:center;gap:.7rem;font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--white);font-weight:600;flex-shrink:0}
+.s-dot{color:var(--gold);font-size:1.1rem}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ABOUT GRID */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.about-imgs{position:relative;height:560px}
+.img-main{position:absolute;top:0;left:0;width:74%;height:80%;border-radius:2px;overflow:hidden;box-shadow:0 24px 56px oklch(18% .04 38/.28)}
+.img-sec{position:absolute;bottom:0;right:0;width:54%;height:54%;border-radius:2px;overflow:hidden;box-shadow:0 16px 38px oklch(18% .04 38/.22);border:4px solid var(--surface)}
+.img-main img,.img-sec img{width:100%;height:100%}
+.badge{position:absolute;bottom:40%;left:55%;background:var(--gold);border-radius:50%;width:96px;height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 22px oklch(64% .115 72/.38);z-index:2}
+.badge .yrs{font-family:var(--font-i);font-size:2.2rem;color:var(--charcoal);line-height:1}
+.badge .snc{font-size:.58rem;letter-spacing:.15em;text-transform:uppercase;color:var(--charcoal);font-weight:700}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2.2rem}
+.stat{padding:1.2rem;background:var(--cream);border-radius:4px}
+.stat-n{font-family:var(--font-i);font-size:2.1rem;color:var(--ember);line-height:1;letter-spacing:.02em}
+.stat-l{font-size:.75rem;color:var(--text-lt);text-transform:uppercase;letter-spacing:.1em;margin-top:.2rem}
+
+/* SERVICES 2x2 */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:oklch(83% .01 70)}
+.svc-blk{position:relative;overflow:hidden;aspect-ratio:4/3;cursor:pointer}
+.svc-blk img{width:100%;height:100%;transition:transform .6s var(--ease-out)}
+.svc-blk:hover img{transform:scale(1.07)}
+.svc-ov{position:absolute;inset:0;background:linear-gradient(135deg,oklch(13% .04 38/.7) 0%,oklch(13% .04 38/.3) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:2rem;transition:background .3s}
+.svc-blk:hover .svc-ov{background:linear-gradient(135deg,oklch(13% .04 38/.5) 0%,oklch(13% .04 38/.2) 100%)}
+.svc-n{font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.3rem}
+.svc-h{font-family:var(--font-d);font-size:1.75rem;color:var(--white);line-height:1.2;margin-bottom:.4rem}
+.svc-d{font-size:.84rem;color:oklch(84% 0 0);line-height:1.5}
+.svc-arrow{display:inline-flex;align-items:center;gap:.45rem;margin-top:.9rem;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700;transition:gap .2s}
+.svc-blk:hover .svc-arrow{gap:.7rem}
+
+/* FOOD GRID */
+.food-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.food-card{position:relative;border-radius:4px;overflow:hidden;aspect-ratio:4/3;cursor:pointer;box-shadow:0 4px 18px oklch(18% .04 38/.1);transition:transform .3s var(--ease-out),box-shadow .3s}
+.food-card:hover{transform:translateY(-4px);box-shadow:0 12px 38px oklch(18% .04 38/.18)}
+.food-card img{width:100%;height:100%;transition:transform .5s var(--ease-out)}
+.food-card:hover img{transform:scale(1.06)}
+.food-card-ov{position:absolute;inset:0;background:linear-gradient(to top,oklch(13% .04 38/.86) 0%,transparent 60%);display:flex;flex-direction:column;justify-content:flex-end;padding:1.2rem}
+.fc-name{font-family:var(--font-d);font-size:1.05rem;font-weight:500;color:var(--white);margin-bottom:.15rem}
+.fc-tag{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600}
+
+/* BRAAI SECTION */
+.braai-sec{background:var(--charcoal);position:relative;overflow:hidden}
+.braai-bg{position:absolute;inset:0;opacity:.3}
+.braai-bg img{width:100%;height:100%;object-fit:cover}
+.braai-cnt{position:relative;z-index:2}
+.braai-badge{display:inline-flex;align-items:center;gap:.5rem;background:var(--ember);color:var(--white);padding:.38rem 1.2rem;border-radius:100px;font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:1.4rem}
+.braai-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:1.2rem}
+.braai-item{background:oklch(28% .028 38);border-radius:4px;overflow:hidden;transition:transform .25s var(--ease-out)}
+.braai-item:hover{transform:translateY(-3px)}
+.braai-item-img{height:170px}.braai-item-img img{width:100%;height:100%}
+.braai-item-body{padding:.9rem}
+.braai-nm{font-family:var(--font-d);font-size:1rem;color:var(--cream);font-weight:500}
+.braai-pr{font-size:.76rem;color:var(--gold);font-weight:600;margin-top:.22rem}
+
+/* MENU TABS */
+.menu-tabs{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:2.2rem}
+.m-tab{padding:.48rem 1.15rem;border-radius:100px;font-size:.78rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;background:var(--cream-dk);color:var(--text-lt);transition:background .2s,color .2s;border:none;cursor:pointer;font-family:var(--font-b)}
+.m-tab.on{background:var(--ember);color:var(--white)}
+.m-tab:hover:not(.on){background:var(--cream)}
+.m-panel{display:none}.m-panel.on{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:.9rem}
+.m-item{padding:1.15rem;background:var(--white);border-radius:4px;border-bottom:3px solid transparent;transition:border-color .2s,transform .2s;box-shadow:0 2px 10px oklch(18% .04 38/.05)}
+.m-item:hover{border-color:var(--ember);transform:translateY(-2px)}
+.m-item-n{font-weight:600;font-size:.93rem;margin-bottom:.3rem}
+.m-item-d{font-size:.78rem;color:var(--text-lt);line-height:1.5}
+.m-item-p{margin-top:.6rem;font-size:.82rem;color:var(--ember);font-weight:700}
+
+/* CAKES MASONRY */
+.cakes-grid{columns:3;gap:1.2rem}
+@media(max-width:900px){.cakes-grid{columns:2}}
+@media(max-width:540px){.cakes-grid{columns:1}}
+.cake-card{break-inside:avoid;margin-bottom:1.2rem;border-radius:4px;overflow:hidden;position:relative;cursor:pointer;box-shadow:0 4px 18px oklch(18% .04 38/.1);transition:transform .3s var(--ease-out),box-shadow .3s}
+.cake-card:hover{transform:translateY(-4px);box-shadow:0 12px 38px oklch(18% .04 38/.18)}
+.cake-card img{width:100%;display:block}
+.cake-lbl{position:absolute;bottom:0;left:0;right:0;padding:.9rem;background:linear-gradient(to top,oklch(13% .04 38/.9) 0%,transparent 100%);color:var(--white);font-family:var(--font-d);font-size:.98rem;font-weight:500;opacity:0;transform:translateY(7px);transition:opacity .25s,transform .25s var(--ease-out)}
+.cake-card:hover .cake-lbl{opacity:1;transform:translateY(0)}
+
+/* EVENTS BENTO */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,290px);gap:1.2rem}
+.bento-card{border-radius:6px;overflow:hidden;position:relative;cursor:pointer;transition:transform .3s var(--ease-out)}
+.bento-card:hover{transform:scale(1.02)}
+.bento-card.c2{grid-column:span 2}.bento-card.r2{grid-row:span 2}
+.bento-card img{width:100%;height:100%}
+.bento-ov{position:absolute;inset:0;background:linear-gradient(to top,oklch(13% .04 38/.82) 0%,transparent 60%);padding:1.4rem;display:flex;flex-direction:column;justify-content:flex-end}
+.bento-tag{font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:.22rem}
+.bento-ttl{font-family:var(--font-d);font-size:1.15rem;color:var(--white)}
+
+/* GALLERY */
+.gal-filter{display:flex;gap:.45rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.f-btn{padding:.38rem 1rem;border-radius:100px;font-size:.76rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:transparent;color:var(--text-lt);border:1.5px solid var(--cream-dk);transition:all .2s;cursor:pointer;font-family:var(--font-b)}
+.f-btn.on,.f-btn:hover{background:var(--ember);color:var(--white);border-color:var(--ember)}
+.gal-grid{columns:4;gap:.7rem}
+@media(max-width:1024px){.gal-grid{columns:3}}
+@media(max-width:640px){.gal-grid{columns:2}}
+.gal-item{break-inside:avoid;margin-bottom:.7rem;border-radius:3px;overflow:hidden;cursor:pointer;transition:transform .25s var(--ease-out)}
+.gal-item:hover{transform:scale(1.02)}
+.gal-item img{width:100%;display:block}
+.gal-item.hide{display:none}
+
+/* TESTIMONIALS */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.7rem}
+.testi{padding:1.9rem;background:var(--white);border-radius:4px;box-shadow:0 4px 22px oklch(18% .04 38/.07)}
+.testi-q{font-size:2.8rem;line-height:1;color:var(--gold);font-family:Georgia;margin-bottom:.4rem;display:block}
+.testi-txt{font-size:.93rem;line-height:1.75;font-style:italic;margin-bottom:1.4rem;color:var(--text)}
+.testi-au{display:flex;align-items:center;gap:.7rem}
+.testi-av{width:42px;height:42px;border-radius:50%;background:var(--cream-dk);display:flex;align-items:center;justify-content:center;font-family:var(--font-i);font-size:1.1rem;color:var(--earth)}
+.testi-nm{font-weight:600;font-size:.88rem}
+.testi-ro{font-size:.76rem;color:var(--text-lt)}
+.testi-stars{color:var(--gold);font-size:.82rem;letter-spacing:.1em;margin-bottom:.9rem}
+
+/* WHY US */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.9rem}
+.why-item{text-align:center;padding:1.9rem 1rem}
+.why-ico{font-size:2.4rem;margin-bottom:.9rem;display:block}
+.why-ttl{font-family:var(--font-d);font-size:1.08rem;font-weight:600;margin-bottom:.55rem}
+.why-txt{font-size:.84rem;line-height:1.65;color:oklch(74% .01 70)}
+
+/* VALUES */
+.val-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:2.8rem}
+.val-item{text-align:center}
+.val-ico{font-size:1.9rem;margin-bottom:.7rem}
+.val-ttl{font-family:var(--font-d);font-size:1.08rem;font-weight:600;margin-bottom:.45rem}
+.val-txt{font-size:.86rem;line-height:1.62;color:oklch(78% .01 70)}
+
+/* LOCATION */
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;min-height:480px}
+.loc-info{background:var(--earth);padding:4rem 3rem;display:flex;flex-direction:column;justify-content:center}
+.loc-info h2{font-family:var(--font-d);font-size:2rem;color:var(--cream);margin-bottom:1.8rem}
+.loc-det{display:flex;gap:.9rem;margin-bottom:1.4rem;align-items:flex-start}
+.loc-ico{font-size:1.3rem;margin-top:.1rem;flex-shrink:0}
+.loc-lbl{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:.25rem}
+.loc-val{font-size:.9rem;color:oklch(80% .01 70);line-height:1.6}
+.hrs{display:grid;grid-template-columns:1fr 1fr;gap:.45rem;margin-top:.35rem}
+.hr{font-size:.84rem;color:oklch(80% .01 70)}
+.hr strong{color:var(--cream);display:block;font-size:.75rem}
+.map-wrap{position:relative;min-height:480px;background:var(--cream-dk)}
+.map-wrap iframe{width:100%;height:100%;border:none;display:block}
+
+/* BOOKING */
+.bk-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:5rem;align-items:start}
+.bk-info h2{font-family:var(--font-d);font-size:2.1rem;font-weight:400;color:var(--cream);margin-bottom:1.4rem}
+.bk-info p{font-size:.93rem;color:oklch(78% .01 70);line-height:1.75;margin-bottom:1.8rem}
+.ct-links{display:flex;flex-direction:column;gap:.9rem}
+.ct-link{display:flex;align-items:center;gap:.9rem;padding:.95rem 1.15rem;background:oklch(28% .028 38);border-radius:4px;color:var(--cream);font-size:.88rem;transition:background .2s,transform .2s}
+.ct-link:hover{background:oklch(34% .03 38);transform:translateX(4px)}
+.ct-ico{font-size:1.25rem;flex-shrink:0}
+.ct-lbl{font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:.12rem}
+.ct-val{font-weight:500}
+
+/* FORM */
+.frm{background:var(--white);padding:2.4rem;border-radius:6px}
+.frm h3{font-family:var(--font-d);font-size:1.55rem;font-weight:500;margin-bottom:1.6rem}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:.9rem}
+.f-grp{display:flex;flex-direction:column;gap:.38rem;margin-bottom:1.1rem}
+.f-grp label{font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--text-lt)}
+.f-grp input,.f-grp select,.f-grp textarea{padding:.7rem .95rem;font-size:.93rem;font-family:var(--font-b);border:1.5px solid var(--cream-dk);border-radius:4px;background:var(--surface);color:var(--text);outline:none;transition:border-color .2s,box-shadow .2s}
+.f-grp input:focus,.f-grp select:focus,.f-grp textarea:focus{border-color:var(--ember);box-shadow:0 0 0 3px oklch(52% .175 30/.1)}
+.f-grp textarea{resize:vertical;min-height:96px}
+.f-sub{display:flex;gap:.9rem;align-items:center;flex-wrap:wrap;margin-top:.4rem}
+
+/* PACKAGES */
+.pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.pkg-card{border-radius:6px;overflow:hidden;box-shadow:0 4px 22px oklch(18% .04 38/.09);transition:transform .3s var(--ease-out),box-shadow .3s}
+.pkg-card:hover{transform:translateY(-5px);box-shadow:0 16px 46px oklch(18% .04 38/.16)}
+.pkg-card.feat{border:2px solid var(--ember)}
+.pkg-hd{padding:1.9rem;background:var(--charcoal);text-align:center}
+.pkg-hd.red{background:var(--ember)}
+.pkg-nm{font-family:var(--font-d);font-size:1.55rem;color:var(--cream);font-weight:400}
+.pkg-sub{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-top:.2rem}
+.pkg-bd{padding:1.9rem;background:var(--white)}
+.pkg-feats li{padding:.45rem 0;font-size:.88rem;border-bottom:1px solid var(--cream-dk);display:flex;gap:.45rem}
+.pkg-feats li:last-child{border:none}
+.pkg-chk{color:var(--ember);flex-shrink:0}
+.pkg-cta{display:block;text-align:center;margin-top:1.4rem}
+
+/* PAGE HEADER */
+.ph{background:var(--charcoal);padding:8rem 2rem 3.8rem;text-align:center;position:relative;overflow:hidden}
+.ph-bg{position:absolute;inset:0;opacity:.22}
+.ph-bg img{width:100%;height:100%;object-fit:cover}
+.ph-cnt{position:relative;z-index:2}
+.ph h1{font-family:var(--font-d);font-size:clamp(2.4rem,5vw,3.8rem);color:var(--cream);font-weight:300}
+.ph h1 em{color:var(--gold-lt)}
+.ph p{margin-top:.9rem;font-size:.97rem;color:oklch(73% .01 70);max-width:50ch;margin-left:auto;margin-right:auto;line-height:1.7}
+.crumb{font-size:.76rem;color:oklch(62% .01 70);margin-bottom:.9rem;letter-spacing:.08em}
+.crumb a{color:var(--gold)}.crumb a:hover{text-decoration:underline}
+
+/* MVV */
+.mvv{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2.8rem}
+.mvv-card{padding:2.4rem;border-radius:4px}
+.mvv-card.mis{background:var(--ember);color:var(--white)}
+.mvv-card.vis{background:var(--earth);color:var(--cream)}
+.mvv-card.val{background:var(--gold);color:var(--charcoal)}
+.mvv-card h3{font-family:var(--font-d);font-size:1.45rem;margin-bottom:.9rem}
+.mvv-card p{font-size:.9rem;line-height:1.75;opacity:.92}
+
+/* FAQ */
+.faq-list{max-width:700px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--cream-dk)}
+.faq-q{width:100%;text-align:left;padding:1.2rem 0;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.97rem;font-weight:500;background:none;color:var(--text);cursor:pointer;font-family:var(--font-b)}
+.faq-ic{font-size:1.2rem;color:var(--ember);transition:transform .25s var(--ease-out);flex-shrink:0}
+.faq-item.open .faq-ic{transform:rotate(45deg)}
+.faq-ans{max-height:0;overflow:hidden;transition:max-height .35s var(--ease-out);font-size:.9rem;line-height:1.75;color:var(--text-lt)}
+.faq-item.open .faq-ans{max-height:280px;padding-bottom:1.2rem}
+
+/* NEWSLETTER */
+.nl{background:var(--gold);padding:3.4rem 2rem;text-align:center}
+.nl h2{font-family:var(--font-d);font-size:1.95rem;font-weight:400;color:var(--charcoal);margin-bottom:.65rem}
+.nl p{color:oklch(28% .03 38);margin-bottom:1.9rem;font-size:.93rem}
+.nl-form{display:flex;gap:.45rem;max-width:420px;margin:0 auto}
+.nl-form input{flex:1;padding:.72rem 1.15rem;border-radius:4px;border:none;font-size:.93rem;font-family:var(--font-b);background:oklch(98% .01 70);outline:none}
+.nl-form button{padding:.72rem 1.4rem;background:var(--charcoal);color:var(--white);border-radius:4px;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:background .2s;cursor:pointer;border:none;font-family:var(--font-b)}
+.nl-form button:hover{background:var(--earth)}
+
+/* FOOTER */
+.footer{background:var(--charcoal);padding:4rem 2rem 2rem}
+.ft-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2.8rem;max-width:1200px;margin:0 auto 2.8rem}
+.ft-brand img{height:56px;margin-bottom:1.1rem;filter:brightness(0) invert(1)}
+.ft-brand p{font-size:.86rem;color:oklch(62% .01 70);line-height:1.75;max-width:28ch}
+.ft-social{display:flex;gap:.7rem;margin-top:1.4rem}
+.soc{width:34px;height:34px;border-radius:50%;background:oklch(28% .02 40);color:oklch(68% .01 70);display:flex;align-items:center;justify-content:center;font-size:.85rem;transition:background .2s,color .2s}
+.soc:hover{background:var(--ember);color:var(--white)}
+.ft-col h4{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:1.15rem}
+.ft-col a{display:block;font-size:.86rem;color:oklch(62% .01 70);padding:.28rem 0;transition:color .2s}
+.ft-col a:hover{color:var(--cream)}
+.ft-bot{max-width:1200px;margin:0 auto;border-top:1px solid oklch(30% .018 40);padding-top:1.4rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.7rem}
+.ft-bot p{font-size:.76rem;color:oklch(48% .01 70)}
+
+/* LIGHTBOX */
+.lb{position:fixed;inset:0;z-index:500;background:oklch(7% .01 40/.95);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s var(--ease-out)}
+.lb.open{opacity:1;pointer-events:all}
+.lb-img{max-width:90vw;max-height:86vh;border-radius:4px;object-fit:contain}
+.lb-cls{position:absolute;top:1.4rem;right:1.4rem;background:oklch(24% .02 40);color:#fff;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.15rem;cursor:pointer;transition:background .2s;border:none}
+.lb-cls:hover{background:var(--ember)}
+.lb-prev,.lb-next{position:absolute;top:50%;transform:translateY(-50%);background:oklch(24% .02 40/.8);color:#fff;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.25rem;cursor:pointer;transition:background .2s;border:none}
+.lb-prev{left:1.4rem}.lb-next{right:1.4rem}
+.lb-prev:hover,.lb-next:hover{background:var(--ember)}
+
+/* FLOATING WA */
+.wa-float{position:fixed;bottom:2rem;right:2rem;z-index:300;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px #25d36648;animation:waPulse 3s ease-in-out infinite;transition:transform .2s var(--ease-out)}
+.wa-float:hover{transform:scale(1.1);animation:none;box-shadow:0 8px 28px #25d36668}
+.wa-float svg{width:27px;height:27px;fill:#fff}
+@keyframes waPulse{0%,100%{box-shadow:0 4px 18px #25d36648}50%{box-shadow:0 4px 28px #25d36680,0 0 0 7px #25d36614}}
+
+/* BACK TO TOP */
+.btt{position:fixed;bottom:6.5rem;right:2rem;z-index:300;width:42px;height:42px;border-radius:50%;background:var(--earth);color:var(--cream);display:flex;align-items:center;justify-content:center;font-size:.95rem;opacity:0;pointer-events:none;transition:opacity .2s;box-shadow:0 4px 14px oklch(18% .04 38/.18);border:none;cursor:pointer}
+.btt.show{opacity:1;pointer-events:all}
+.btt:hover{background:var(--ember)}
+
+/* ANIMATIONS */
+@keyframes slideUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+.ani{opacity:0;transform:translateY(15px);transition:opacity .6s var(--ease-out),transform .6s var(--ease-out)}
+.ani.vis{opacity:1;transform:none}
+.stg>*{opacity:0;transform:translateY(15px);transition:opacity .5s var(--ease-out),transform .5s var(--ease-out)}
+.stg.vis>*:nth-child(1){opacity:1;transform:none;transition-delay:0ms}
+.stg.vis>*:nth-child(2){opacity:1;transform:none;transition-delay:60ms}
+.stg.vis>*:nth-child(3){opacity:1;transform:none;transition-delay:120ms}
+.stg.vis>*:nth-child(4){opacity:1;transform:none;transition-delay:180ms}
+.stg.vis>*:nth-child(5){opacity:1;transform:none;transition-delay:240ms}
+.stg.vis>*:nth-child(6){opacity:1;transform:none;transition-delay:300ms}
+.stg.vis>*:nth-child(n+7){opacity:1;transform:none;transition-delay:360ms}
+
+/* PROMO BANNER */
+.promo{background:linear-gradient(90deg,var(--ember) 0%,oklch(42% .14 30) 100%);padding:.85rem 2rem;display:flex;align-items:center;justify-content:center;gap:1.4rem;flex-wrap:wrap}
+.promo p{font-size:.86rem;color:var(--white);font-weight:500}
+.promo-x{background:none;color:oklch(88% 0 0/.7);font-size:1.15rem;line-height:1;cursor:pointer;border:none;transition:color .2s}
+.promo-x:hover{color:#fff}
+
+/* RESPONSIVE */
+@media(max-width:1100px){
+  .about-grid{grid-template-columns:1fr;gap:3rem}
+  .about-imgs{height:390px;max-width:500px}
+  .bk-grid{grid-template-columns:1fr;gap:2.4rem}
+  .ft-grid{grid-template-columns:1fr 1fr;gap:2rem}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .pkg-grid{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:auto}
+  .bento-card.c2{grid-column:span 2}.bento-card.r2{grid-row:auto}
+  .loc-grid{grid-template-columns:1fr}
+  .map-wrap{min-height:300px}
+  .testi-grid{grid-template-columns:1fr}
+}
+@media(max-width:768px){
+  :root{--gap:3rem}
+  .nav-links{display:none}.hamburger{display:flex}.mob-menu{display:flex}
+  .sec{padding:3.8rem 1.25rem}.sec-sm{padding:2.5rem 1.25rem}
+  .svc-grid{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr}
+  .bento-card.c2{grid-column:span 1}
+  .about-imgs{height:310px}
+  .badge{width:80px;height:80px}.badge .yrs{font-size:1.8rem}
+  .hero-content{padding:0 1.25rem 4rem}
+  .mvv{grid-template-columns:1fr}
+  .val-grid{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .ft-grid{grid-template-columns:1fr}
+  .f-row{grid-template-columns:1fr}
+  .nl-form{flex-direction:column}
+  .food-grid{grid-template-columns:repeat(2,1fr)}
+  .braai-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:1fr 1fr}
+  .pkg-grid{grid-template-columns:1fr}
+}
+@media(max-width:480px){
+  .hero-btns .btn{padding:.6rem 1.1rem;font-size:.74rem}
+  .braai-grid{grid-template-columns:1fr}
+  .food-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms !important;transition-duration:.01ms !important}}
+</style>
+</head>
+<body>
+
+<!-- PROMO BANNER -->
+<div class="promo" id="promo">
+  <p>🔥 <strong>Friday &amp; Weekend Chicken Dust Specials</strong> — Quarter, Half &amp; Full Chicken! Order early via WhatsApp.</p>
+  <button class="promo-x" onclick="document.getElementById('promo').style.display='none'" aria-label="Close">✕</button>
+</div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-logo" onclick="go('home')">
+    <img src="images/logo.jpg" alt="Nwabah Events and Kitchen Logo">
+    <div><span class="brand">Nwabah Events &amp; Kitchen</span><span class="sub">Umlazi · KwaZulu-Natal</span></div>
+  </div>
+  <div class="nav-links">
+    <a href="#" onclick="go('home')" id="nl-home" class="active">Home</a>
+    <a href="#" onclick="go('about')" id="nl-about">About</a>
+    <a href="#" onclick="go('catering')" id="nl-catering">Catering</a>
+    <a href="#" onclick="go('cakes')" id="nl-cakes">Cakes</a>
+    <a href="#" onclick="go('events')" id="nl-events">Events</a>
+    <a href="#" onclick="go('gallery')" id="nl-gallery">Gallery</a>
+    <a href="#" onclick="go('menu')" id="nl-menu">Menu</a>
+    <a href="#" onclick="go('booking')" id="nl-booking" class="cta-btn">Book Now</a>
+  </div>
+  <button class="hamburger" id="ham" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mob">
+  <a href="#" onclick="go('home');closeM()">Home</a>
+  <a href="#" onclick="go('about');closeM()">About</a>
+  <a href="#" onclick="go('catering');closeM()">Catering</a>
+  <a href="#" onclick="go('cakes');closeM()">Cakes</a>
+  <a href="#" onclick="go('events');closeM()">Events</a>
+  <a href="#" onclick="go('gallery');closeM()">Gallery</a>
+  <a href="#" onclick="go('menu');closeM()">Menu</a>
+  <a href="#" onclick="go('booking');closeM()" class="mob-cta">Book Now</a>
+</div>
+
+<!-- =========================================================
+     HOME PAGE
+     ========================================================= -->
+<div class="page active" id="pg-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-slide on"><img src="images/IMG_5945.jpg" alt="Nwabah catering spread" loading="eager"></div>
+    <div class="hero-slide"><img src="images/IMG_5977.jpg" alt="Chicken dust braai" loading="lazy"></div>
+    <div class="hero-slide"><img src="images/IMG_5920.jpg" alt="Grilled chicken platter" loading="lazy"></div>
+    <div class="hero-slide"><img src="images/IMG_5881.jpg" alt="Event decoration" loading="lazy"></div>
+    <div class="hero-slide"><img src="images/IMG_5930.jpg" alt="Custom celebration cake" loading="lazy"></div>
+    <div class="hero-ov"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">🌍 Serving Umlazi &amp; Greater Durban since 2014</p>
+      <h1 class="hero-title">Nwabah<br><em>Events &amp; Kitchen</em></h1>
+      <p class="hero-tag">Delicious Food. Beautiful Events. Memorable Celebrations. — From our community kitchen to your special occasion, taste the love in every bite.</p>
+      <div class="hero-btns">
+        <button class="btn btn-red" onclick="go('booking')">Book Catering</button>
+        <button class="btn btn-gold" onclick="go('cakes')">Order a Cake</button>
+        <button class="btn btn-out" onclick="go('menu')">Weekly Menu</button>
+        <a class="btn btn-wa" href="https://wa.me/27000000000?text=Hi%20Nwabah!%20I%27d%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" style="width:15px;height:15px;fill:#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          WhatsApp Us
+        </a>
+      </div>
+    </div>
+    <div class="hero-dots" id="hd"></div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="strip"><div class="strip-inner" id="si">
+    <span class="s-item"><span class="s-dot">★</span>Catering Services</span>
+    <span class="s-item"><span class="s-dot">★</span>Custom Cakes</span>
+    <span class="s-item"><span class="s-dot">★</span>Event Decorations</span>
+    <span class="s-item"><span class="s-dot">★</span>Chicken Dust Specials</span>
+    <span class="s-item"><span class="s-dot">★</span>Wedding Catering</span>
+    <span class="s-item"><span class="s-dot">★</span>Traditional Ceremonies</span>
+    <span class="s-item"><span class="s-dot">★</span>Kids Parties</span>
+    <span class="s-item"><span class="s-dot">★</span>Braai Packages</span>
+    <span class="s-item"><span class="s-dot">★</span>Catering Services</span>
+    <span class="s-item"><span class="s-dot">★</span>Custom Cakes</span>
+    <span class="s-item"><span class="s-dot">★</span>Event Decorations</span>
+    <span class="s-item"><span class="s-dot">★</span>Chicken Dust Specials</span>
+    <span class="s-item"><span class="s-dot">★</span>Wedding Catering</span>
+    <span class="s-item"><span class="s-dot">★</span>Traditional Ceremonies</span>
+    <span class="s-item"><span class="s-dot">★</span>Kids Parties</span>
+    <span class="s-item"><span class="s-dot">★</span>Braai Packages</span>
+  </div></div>
+
+  <!-- ABOUT INTRO -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-imgs ani">
+          <div class="img-main"><img src="images/IMG_5945.jpg" alt="Nwabah catering spread"></div>
+          <div class="img-sec"><img src="images/IMG_5960.jpg" alt="Mandisa at Nwabah Kitchen — Red Container"></div>
+          <div class="badge"><span class="yrs">10</span><span class="snc">Years</span></div>
+        </div>
+        <div class="ani">
+          <p class="lbl">Our Story</p>
+          <h2 class="hdg">Where <em>Passion for Food</em> Meets Celebration</h2>
+          <p class="desc">Nwabah Events and Kitchen was born from love of community, culture, and good food. Founded by Mandisa Ntandokazi Mkhize, we started as a local kitchen serving homemade meals in Umlazi D Section and have grown into one of KwaZulu-Natal's most trusted names for catering, custom cakes, and events.</p>
+          <p class="desc" style="margin-top:.9rem">For a decade, we have served weddings, umembeso ceremonies, graduations, birthdays, and community events with the same warmth and quality that makes us different.</p>
+          <div class="stats stg">
+            <div class="stat"><div class="stat-n">10+</div><div class="stat-l">Years of Experience</div></div>
+            <div class="stat"><div class="stat-n">500+</div><div class="stat-l">Events Catered</div></div>
+            <div class="stat"><div class="stat-n">1000+</div><div class="stat-l">Happy Clients</div></div>
+            <div class="stat"><div class="stat-n">50+</div><div class="stat-l">Menu Items</div></div>
+          </div>
+          <div style="margin-top:2rem"><button class="btn btn-out-dk" onclick="go('about')">Our Full Story →</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="sec-sm sec-cream">
+    <div class="wrap-wide">
+      <div class="sec-head c ani"><p class="lbl">What We Do</p><h2 class="hdg">Four Pillars of <em>Excellence</em></h2></div>
+      <div class="svc-grid stg">
+        <div class="svc-blk" onclick="go('catering')">
+          <img src="images/IMG_5868.jpg" alt="Catering and food">
+          <div class="svc-ov"><div class="svc-n">01 — Catering &amp; Food</div><h3 class="svc-h">Catering &amp; Meals</h3><p class="svc-d">Traditional South African dishes to modern event platters — we feed your celebration.</p><span class="svc-arrow">Explore Menu →</span></div>
+        </div>
+        <div class="svc-blk" onclick="go('cakes')">
+          <img src="images/IMG_5930.jpg" alt="Custom cakes">
+          <div class="svc-ov"><div class="svc-n">02 — Cakes</div><h3 class="svc-h">Custom Cakes</h3><p class="svc-d">Handcrafted cakes for every milestone — weddings, birthdays, graduations and more.</p><span class="svc-arrow">Order a Cake →</span></div>
+        </div>
+        <div class="svc-blk" onclick="go('events')">
+          <img src="images/IMG_5881.jpg" alt="Event decoration">
+          <div class="svc-ov"><div class="svc-n">03 — Events</div><h3 class="svc-h">Events &amp; Decor</h3><p class="svc-d">Full event setup, balloon styling, backdrops, table settings and themed décor.</p><span class="svc-arrow">Plan Your Event →</span></div>
+        </div>
+        <div class="svc-blk" onclick="go('menu')">
+          <img src="images/IMG_5977.jpg" alt="Chicken dust braai specials">
+          <div class="svc-ov"><div class="svc-n">04 — Braai</div><h3 class="svc-h">Chicken Dust &amp; Braai</h3><p class="svc-d">Our famous Friday &amp; weekend specials. Quarter, half and full chicken.</p><span class="svc-arrow">See Specials →</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED FOOD -->
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head ani"><p class="lbl">Featured Dishes</p><h2 class="hdg">Made with <em>Love &amp; Spice</em></h2><p class="desc">Every plate is freshly prepared with quality ingredients and the flavours of KwaZulu-Natal.</p></div>
+      <div class="food-grid stg">
+        <div class="food-card" onclick="lb('images/IMG_5868.jpg')"><img src="images/IMG_5868.jpg" alt="Briyani"><div class="food-card-ov"><div class="fc-name">Briyani &amp; Salads</div><div class="fc-tag">Catering Special</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5870.jpg')"><img src="images/IMG_5870.jpg" alt="Beef stew"><div class="food-card-ov"><div class="fc-name">Beef Stew &amp; Salads</div><div class="fc-tag">Traditional Favourite</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5920.jpg')"><img src="images/IMG_5920.jpg" alt="Grilled chicken"><div class="food-card-ov"><div class="fc-name">Grilled Chicken Platter</div><div class="fc-tag">Chicken Dust Special</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5907.jpg')"><img src="images/IMG_5907.jpg" alt="Wings"><div class="food-card-ov"><div class="fc-name">Spiced Chicken Wings</div><div class="fc-tag">Street Food</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5945.jpg')"><img src="images/IMG_5945.jpg" alt="Catering spread"><div class="food-card-ov"><div class="fc-name">Full Catering Spread</div><div class="fc-tag">Event Catering</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5984.jpg')"><img src="images/IMG_5984.jpg" alt="Pastries"><div class="food-card-ov"><div class="fc-name">Muffins &amp; Pastries</div><div class="fc-tag">Baked Goods</div></div></div>
+      </div>
+      <div style="text-align:center;margin-top:2.2rem"><button class="btn btn-out-dk" onclick="go('catering')">View Full Menu</button></div>
+    </div>
+  </section>
+
+  <!-- BRAAI SPECIAL -->
+  <section class="sec braai-sec">
+    <div class="braai-bg"><img src="images/IMG_5977.jpg" alt="Braai background"></div>
+    <div class="wrap braai-cnt">
+      <div style="text-align:center;margin-bottom:3rem" class="ani">
+        <span class="braai-badge">🔥 Every Friday &amp; Weekend</span>
+        <p class="lbl" style="color:var(--gold)">Chicken Dust Specials</p>
+        <h2 class="hdg" style="color:var(--white)">The <em>Braai</em> Experience</h2>
+        <p style="color:oklch(78% .01 70);max-width:50ch;margin:0 auto">Our legendary specials are available every Friday, Saturday and Sunday. Order early to avoid missing out!</p>
+      </div>
+      <div class="braai-grid stg">
+        <div class="braai-item"><div class="braai-item-img"><img src="images/IMG_5977.jpg" alt="Full braai chicken"></div><div class="braai-item-body"><div class="braai-nm">Braai Chicken (Full)</div><div class="braai-pr">Price on Request</div></div></div>
+        <div class="braai-item"><div class="braai-item-img"><img src="images/IMG_5920.jpg" alt="Half chicken and chips"></div><div class="braai-item-body"><div class="braai-nm">Half Chicken &amp; Chips</div><div class="braai-pr">Price on Request</div></div></div>
+        <div class="braai-item"><div class="braai-item-img"><img src="images/IMG_5907.jpg" alt="Quarter chicken"></div><div class="braai-item-body"><div class="braai-nm">Quarter Chicken &amp; Chips</div><div class="braai-pr">Price on Request</div></div></div>
+        <div class="braai-item"><div class="braai-item-img"><img src="images/IMG_5945.jpg" alt="Family braai pack"></div><div class="braai-item-body"><div class="braai-nm">Family Braai Pack</div><div class="braai-pr">Price on Request</div></div></div>
+      </div>
+      <div style="text-align:center;margin-top:2.8rem">
+        <a class="btn btn-wa" href="https://wa.me/27000000000?text=Hi%20Nwabah!%20I%27d%20like%20to%20order%20a%20Chicken%20Dust%20Special%20please." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" style="width:15px;height:15px;fill:#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Order via WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAKES PREVIEW -->
+  <section class="sec sec-cream">
+    <div class="wrap">
+      <div class="sec-head ani"><p class="lbl">Custom Cakes</p><h2 class="hdg">Cakes that <em>Steal the Show</em></h2><p class="desc">Every cake is handcrafted to match your vision — from elegant wedding tiers to fun kids themes.</p></div>
+      <div class="cakes-grid stg">
+        <div class="cake-card" onclick="lb('images/IMG_5930.jpg')"><img src="images/IMG_5930.jpg" alt="Beer cake"><div class="cake-lbl">Beer Lover Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5984.jpg')"><img src="images/IMG_5984.jpg" alt="Pastries"><div class="cake-lbl">Mini Pastries</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5924.jpg')"><img src="images/IMG_5924.jpg" alt="Birthday cake"><div class="cake-lbl">Birthday Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5925.jpg')"><img src="images/IMG_5925.jpg" alt="Celebration cake"><div class="cake-lbl">Celebration Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5926.jpg')"><img src="images/IMG_5926.jpg" alt="Themed cake"><div class="cake-lbl">Themed Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5927.jpg')"><img src="images/IMG_5927.jpg" alt="Wedding cake"><div class="cake-lbl">Wedding Cake</div></div>
+      </div>
+      <div style="text-align:center;margin-top:2.2rem"><button class="btn btn-red" onclick="go('cakes')">View All Cakes &amp; Order</button></div>
+    </div>
+  </section>
+
+  <!-- EVENTS BENTO -->
+  <section class="sec">
+    <div class="wrap-wide">
+      <div class="sec-head ani"><p class="lbl">Events &amp; Decorations</p><h2 class="hdg">We Create <em>Unforgettable</em> Moments</h2></div>
+      <div class="bento stg">
+        <div class="bento-card c2" onclick="lb('images/IMG_5881.jpg')"><img src="images/IMG_5881.jpg" alt="Birthday balloon decor"><div class="bento-ov"><div class="bento-tag">Birthday Parties</div><div class="bento-ttl">Balloon &amp; Backdrop Styling</div></div></div>
+        <div class="bento-card" onclick="lb('images/IMG_5882.jpg')"><img src="images/IMG_5882.jpg" alt="Traditional ceremony"><div class="bento-ov"><div class="bento-tag">Traditional Ceremonies</div><div class="bento-ttl">Umembeso Setup</div></div></div>
+        <div class="bento-card" onclick="lb('images/IMG_5883.jpg')"><img src="images/IMG_5883.jpg" alt="Kids party"><div class="bento-ov"><div class="bento-tag">Kids Parties</div><div class="bento-ttl">Fun Themed Parties</div></div></div>
+        <div class="bento-card" onclick="lb('images/IMG_5884.jpg')"><img src="images/IMG_5884.jpg" alt="Wedding decor"><div class="bento-ov"><div class="bento-tag">Weddings</div><div class="bento-ttl">Elegant Table &amp; Stage Decor</div></div></div>
+        <div class="bento-card" onclick="lb('images/IMG_5885.jpg')"><img src="images/IMG_5885.jpg" alt="Graduation celebration"><div class="bento-ov"><div class="bento-tag">Graduations</div><div class="bento-ttl">Graduation Celebrations</div></div></div>
+      </div>
+      <div style="text-align:center;margin-top:2.2rem"><button class="btn btn-out-dk" onclick="go('events')">View Events Portfolio</button></div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="sec sec-cream">
+    <div class="wrap">
+      <div class="sec-head c ani"><p class="lbl">Client Reviews</p><h2 class="hdg">What Our <em>Clients Say</em></h2></div>
+      <div class="testi-grid stg">
+        <div class="testi"><div class="testi-stars">★★★★★</div><span class="testi-q">"</span><p class="testi-txt">Nwabah catered my daughter's wedding and we were blown away. The food was exceptional and every guest was raving about the briyani. The cake was absolutely stunning!</p><div class="testi-au"><div class="testi-av">TN</div><div><div class="testi-nm">Thandi Nkosi</div><div class="testi-ro">Wedding Client · Umlazi</div></div></div></div>
+        <div class="testi"><div class="testi-stars">★★★★★</div><span class="testi-q">"</span><p class="testi-txt">The chicken dust on Fridays is legendary in our area! My whole family orders every weekend. Mandisa has been serving the community with such quality and love for years. Nobody does it like Nwabah.</p><div class="testi-au"><div class="testi-av">SM</div><div><div class="testi-nm">Sipho Mkhize</div><div class="testi-ro">Regular Customer · Umlazi D</div></div></div></div>
+        <div class="testi"><div class="testi-stars">★★★★★</div><span class="testi-q">"</span><p class="testi-txt">I ordered a custom cake for my son's birthday and it was beyond what I imagined! Nwabah also decorated the whole event — balloons, backdrop, table settings. My son talks about it to this day!</p><div class="testi-au"><div class="testi-av">ZD</div><div><div class="testi-nm">Zanele Dlamini</div><div class="testi-ro">Birthday Party Client</div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="sec sec-dark">
+    <div class="wrap">
+      <div class="sec-head c ani"><p class="lbl lbl-dark">Why Choose Us</p><h2 class="hdg" style="color:var(--cream)">The Nwabah <em>Difference</em></h2></div>
+      <div class="why-grid stg">
+        <div class="why-item"><span class="why-ico">🍽️</span><h3 class="why-ttl" style="color:var(--cream)">Authentic Flavours</h3><p class="why-txt">Traditional South African recipes perfected over 10 years of cooking for communities across KZN.</p></div>
+        <div class="why-item"><span class="why-ico">🎂</span><h3 class="why-ttl" style="color:var(--cream)">Custom Creations</h3><p class="why-txt">Every cake handcrafted to your exact specifications — no order is too unique for our bakers.</p></div>
+        <div class="why-item"><span class="why-ico">💐</span><h3 class="why-ttl" style="color:var(--cream)">Full Event Service</h3><p class="why-txt">From décor to catering to desserts — we handle everything so you can celebrate.</p></div>
+        <div class="why-item"><span class="why-ico">❤️</span><h3 class="why-ttl" style="color:var(--cream)">Community Roots</h3><p class="why-txt">Umlazi born and community driven. We take pride in serving our neighbours with excellence.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <div class="loc-grid">
+    <div class="loc-info">
+      <p class="lbl">Find Us</p>
+      <h2>Visit <em style="font-style:italic;color:var(--gold-lt)">Our Kitchen</em></h2>
+      <div class="loc-det"><span class="loc-ico">📍</span><div><div class="loc-lbl">Address</div><p class="loc-val">D 1447, Ntonto Zulu Dr<br>Umlazi D Section, Durban 4031<br>KwaZulu-Natal, South Africa<br><em>(Carwash at the Red Container)</em></p></div></div>
+      <div class="loc-det"><span class="loc-ico">🕒</span><div><div class="loc-lbl">Operating Hours</div><div class="hrs"><div class="hr"><strong>Mon – Fri</strong>8am – 6pm</div><div class="hr"><strong>Saturday</strong>7am – 8pm</div><div class="hr"><strong>Sunday</strong>8am – 5pm</div><div class="hr"><strong>Events</strong>By appointment</div></div></div></div>
+      <div style="margin-top:1.8rem;display:flex;gap:.7rem;flex-wrap:wrap">
+        <a class="btn btn-wa" href="https://wa.me/27000000000" target="_blank" rel="noopener">WhatsApp Us</a>
+        <button class="btn btn-out" onclick="go('booking')" style="border-color:var(--gold);color:var(--gold)">Book Now</button>
+      </div>
+    </div>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3461.05!2d30.9068!3d-29.9690!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ef7a9b9b9b9b9b9%3A0x0!2zMjnCsDU4JzA4LjQiUyAzMMKwNTQnMjQuNSJF!5e0!3m2!1sen!2sza!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Nwabah Events and Kitchen Location — Umlazi D Section"></iframe>
+    </div>
+  </div>
+
+  <!-- NEWSLETTER -->
+  <div class="nl ani">
+    <h2>Stay Updated with <em style="font-style:italic">Weekly Specials</em></h2>
+    <p>Get our weekly menu, specials, and promotions sent straight to your inbox.</p>
+    <form class="nl-form" onsubmit="nlSub(event)">
+      <input type="email" placeholder="Enter your email address" required>
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+
+</div><!-- /HOME -->
+
+<!-- =========================================================
+     ABOUT PAGE
+     ========================================================= -->
+<div class="page" id="pg-about">
+  <div class="ph"><div class="ph-bg"><img src="images/IMG_5945.jpg" alt="About Nwabah"></div><div class="ph-cnt"><p class="crumb"><a href="#" onclick="go('home')">Home</a> / About Us</p><h1>Our <em>Story</em></h1><p>A decade of passion, community, and extraordinary food in the heart of Umlazi.</p></div></div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-imgs ani">
+          <div class="img-main"><img src="images/IMG_5960.jpg" alt="Mandisa at the Red Container"></div>
+          <div class="img-sec"><img src="images/IMG_5945.jpg" alt="Nwabah catering setup"></div>
+          <div class="badge"><span class="yrs">10</span><span class="snc">Years</span></div>
+        </div>
+        <div class="ani">
+          <p class="lbl">The Founder</p>
+          <h2 class="hdg">Mandisa Ntandokazi <em>Mkhize</em></h2>
+          <p class="desc">Growing up in Umlazi, Mandisa always had a passion for bringing people together through food. What started as cooking for family and neighbours gradually became something much bigger — a full-service catering and events brand that has touched thousands of lives across KwaZulu-Natal.</p>
+          <p class="desc" style="margin-top:.9rem">In 2014, Mandisa launched Nwabah Events and Kitchen driven by a vision to provide quality, affordable, and culturally rich food and event experiences to her community. The business grew through word of mouth, the quality of her cooking, and her dedication to making every client feel valued.</p>
+          <p class="desc" style="margin-top:.9rem">Today, operating from the carwash at the iconic Red Container in Umlazi D Section, Nwabah is a household name across the township — known for the Friday chicken dust specials, beautiful custom cakes, and events that create lasting memories.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-cream">
+    <div class="wrap">
+      <div class="sec-head c ani"><p class="lbl">Our Foundation</p><h2 class="hdg">Mission, <em>Vision</em> &amp; Values</h2></div>
+      <div class="mvv stg">
+        <div class="mvv-card mis"><h3>Our Mission</h3><p>To deliver exceptional food, beautiful event experiences, and heartfelt service that celebrate African culture, community, and family — making every occasion truly memorable.</p></div>
+        <div class="mvv-card vis"><h3>Our Vision</h3><p>To be the most trusted and celebrated catering and events company in KwaZulu-Natal, representing township entrepreneurship, culinary excellence, and African hospitality at its finest.</p></div>
+        <div class="mvv-card val"><h3>Our Values</h3><p>Community first. Quality without compromise. Warmth and hospitality in everything we do. Celebrating culture and heritage through food, events, and creativity.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-dark">
+    <div class="wrap">
+      <div class="sec-head c ani"><p class="lbl lbl-dark">By the Numbers</p><h2 class="hdg" style="color:var(--cream)">A Decade of <em>Excellence</em></h2></div>
+      <div class="stats stg" style="grid-template-columns:repeat(4,1fr);max-width:860px;margin:0 auto">
+        <div class="stat" style="background:oklch(28% .025 38);text-align:center"><div class="stat-n">10+</div><div class="stat-l" style="color:oklch(68% .01 70)">Years Serving Umlazi</div></div>
+        <div class="stat" style="background:oklch(28% .025 38);text-align:center"><div class="stat-n">500+</div><div class="stat-l" style="color:oklch(68% .01 70)">Events Catered</div></div>
+        <div class="stat" style="background:oklch(28% .025 38);text-align:center"><div class="stat-n">1000+</div><div class="stat-l" style="color:oklch(68% .01 70)">Happy Clients</div></div>
+        <div class="stat" style="background:oklch(28% .025 38);text-align:center"><div class="stat-n">100%</div><div class="stat-l" style="color:oklch(68% .01 70)">Heart &amp; Passion</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head c ani"><p class="lbl">Community Impact</p><h2 class="hdg">Rooted in <em>Umlazi</em></h2><p class="desc" style="margin:0 auto">Nwabah is more than a business — it is a community institution. From supporting local suppliers to employing local staff, every aspect of our operation gives back to the neighbourhood that raised us.</p></div>
+      <div class="val-grid sec-cream" style="padding:3rem 2rem;border-radius:8px">
+        <div class="val-item"><div class="val-ico">🌍</div><h4 class="val-ttl">Local Sourcing</h4><p class="val-txt" style="color:var(--text-lt)">We support local suppliers and markets, keeping money and opportunity within the community.</p></div>
+        <div class="val-item"><div class="val-ico">👩‍🍳</div><h4 class="val-ttl">Skills &amp; Employment</h4><p class="val-txt" style="color:var(--text-lt)">Creating jobs and training opportunities for young people in Umlazi through our kitchen and events operations.</p></div>
+        <div class="val-item"><div class="val-ico">🎉</div><h4 class="val-ttl">Cultural Pride</h4><p class="val-txt" style="color:var(--text-lt)">Celebrating Zulu culture and tradition in our food, décor, and events — keeping our heritage alive and vibrant.</p></div>
+      </div>
+    </div>
+  </section>
+</div><!-- /ABOUT -->
+
+<!-- =========================================================
+     CATERING PAGE
+     ========================================================= -->
+<div class="page" id="pg-catering">
+  <div class="ph"><div class="ph-bg"><img src="images/IMG_5868.jpg" alt="Catering"></div><div class="ph-cnt"><p class="crumb"><a href="#" onclick="go('home')">Home</a> / Catering &amp; Food</p><h1>Catering &amp; <em>Food Services</em></h1><p>From traditional South African dishes to modern event catering — we feed your celebration.</p></div></div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head ani"><p class="lbl">Full Menu</p><h2 class="hdg">Our <em>Catering Menu</em></h2><p class="desc">Freshly prepared for every occasion. Select from traditional, contemporary, and street food options.</p></div>
+      <div class="menu-tabs">
+        <button class="m-tab on" onclick="mTab(this,'ct-meat')">🥩 Meat</button>
+        <button class="m-tab" onclick="mTab(this,'ct-starch')">🍚 Starches</button>
+        <button class="m-tab" onclick="mTab(this,'ct-veg')">🥦 Vegetables</button>
+        <button class="m-tab" onclick="mTab(this,'ct-salad')">🥗 Salads</button>
+        <button class="m-tab" onclick="mTab(this,'ct-trad')">🫕 Traditional</button>
+        <button class="m-tab" onclick="mTab(this,'ct-street')">🌯 Street Food</button>
+      </div>
+      <div class="m-panel on" id="mp-ct-meat">
+        <div class="m-item"><div class="m-item-n">Beef Curry</div><div class="m-item-d">Slow-cooked tender beef in rich fragrant curry sauce</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Chicken Curry</div><div class="m-item-d">Flavourful chicken curry with fresh spices</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Coated Fish</div><div class="m-item-d">Golden battered fish, perfectly crispy</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Roast Chicken</div><div class="m-item-d">Tender whole roasted chicken with herbs</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Beef Stew</div><div class="m-item-d">Rich, hearty beef stew with vegetables</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Chicken Stew</div><div class="m-item-d">Slow-cooked chicken in tomato and herb sauce</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Beef Tripe</div><div class="m-item-d">Traditional umleqwa — cleaned and slow-cooked</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Fried Fish</div><div class="m-item-d">Lightly seasoned and pan-fried fish</div><div class="m-item-p">Price on Request</div></div>
+      </div>
+      <div class="m-panel" id="mp-ct-starch">
+        <div class="m-item"><div class="m-item-n">Yellow Rice with Lentils</div><div class="m-item-d">Fragrant yellow rice with slow-cooked lentils</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Creamy Samp</div><div class="m-item-d">Rich, buttery samp slow-cooked to perfection</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Savoury Rice</div><div class="m-item-d">Fluffy seasoned rice with mixed vegetables</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Isigwaqane</div><div class="m-item-d">Traditional samp and beans, a Zulu classic</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Spicy Rice</div><div class="m-item-d">Rice with a kick — our secret spice blend</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Savoury Samp</div><div class="m-item-d">Herb-infused samp, slow-cooked</div><div class="m-item-p">Price on Request</div></div>
+      </div>
+      <div class="m-panel" id="mp-ct-veg">
+        <div class="m-item"><div class="m-item-n">Butternut with Cinnamon</div><div class="m-item-d">Sweet roasted butternut with warm cinnamon</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Glazed Carrots</div><div class="m-item-d">Honey-glazed, caramelised to perfection</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Green Beans &amp; Potatoes</div><div class="m-item-d">Tender green beans with soft baby potatoes</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Colourful Veg Medley</div><div class="m-item-d">A vibrant mix of seasonal vegetables</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Sautéed Carrots</div><div class="m-item-d">Lightly sautéed with butter and herbs</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Veg Stir Fry</div><div class="m-item-d">Fresh vegetable stir fry with garlic</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Potatoes, Onion &amp; Peas</div><div class="m-item-d">Comforting classic vegetable combination</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Braised Cabbage</div><div class="m-item-d">Slow-braised with onion and seasoning</div><div class="m-item-p">Price on Request</div></div>
+      </div>
+      <div class="m-panel" id="mp-ct-salad">
+        <div class="m-item"><div class="m-item-n">Chutney Beetroot</div><div class="m-item-d">Tangy beetroot with a chutney twist</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Coleslaw</div><div class="m-item-d">Classic fresh-made coleslaw</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Creamy Beet</div><div class="m-item-d">Rich and creamy beetroot salad</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Summer Pasta Salad</div><div class="m-item-d">Light pasta with fresh vegetables</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Sweet &amp; Sour Beetroot</div><div class="m-item-d">A popular South African favourite</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Chakalaka</div><div class="m-item-d">Spicy South African vegetable relish</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Three Bean Salad</div><div class="m-item-d">Mixed beans in tangy vinaigrette</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Creamy Potato Salad</div><div class="m-item-d">Rich mayo-based potato salad</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Tangy Green Beans &amp; Carrots</div><div class="m-item-d">Refreshing and light</div><div class="m-item-p">Price on Request</div></div>
+      </div>
+      <div class="m-panel" id="mp-ct-trad">
+        <div class="m-item"><div class="m-item-n">Cow Head (Inhloko)</div><div class="m-item-d">Traditional cow head, slow-cooked the authentic way</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Steam Bread (Ujeqe)</div><div class="m-item-d">Soft, fluffy traditional steam bread</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Ulusu (Cow Insides)</div><div class="m-item-d">Cleaned and slow-cooked beef offal</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Spinach (Imifino)</div><div class="m-item-d">Traditional greens, slow-cooked with onion</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Chicken Feet (Walkie Talkies)</div><div class="m-item-d">Spiced and tender chicken feet</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Samp (Umngqusho)</div><div class="m-item-d">Various samp preparations, slow-cooked</div><div class="m-item-p">Price on Request</div></div>
+      </div>
+      <div class="m-panel" id="mp-ct-street">
+        <div class="m-item"><div class="m-item-n">Fish &amp; Chips</div><div class="m-item-d">Crispy battered fish with golden chips</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Bunny Chow</div><div class="m-item-d">Durban's iconic curry bunny chow</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Dagwood Sandwiches</div><div class="m-item-d">Loaded sandwiches with fresh fillings</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Samosas</div><div class="m-item-d">Crispy golden samosas with savoury filling</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Platters</div><div class="m-item-d">Custom platters for any event size</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Wraps</div><div class="m-item-d">Fresh wraps with your choice of filling</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Chicken Wings</div><div class="m-item-d">Spiced and baked or fried wings</div><div class="m-item-p">Price on Request</div></div>
+        <div class="m-item"><div class="m-item-n">Chips</div><div class="m-item-d">Golden crispy chips, seasoned to perfection</div><div class="m-item-p">Price on Request</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-cream">
+    <div class="wrap-wide">
+      <div class="sec-head c ani"><p class="lbl">Food Gallery</p><h2 class="hdg">See Our <em>Dishes</em></h2></div>
+      <div class="food-grid stg">
+        <div class="food-card" onclick="lb('images/IMG_5868.jpg')"><img src="images/IMG_5868.jpg" alt="Food"><div class="food-card-ov"><div class="fc-name">Briyani &amp; Salads</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5869.jpg')"><img src="images/IMG_5869.jpg" alt="Food"><div class="food-card-ov"><div class="fc-name">Plated Meal</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5870.jpg')"><img src="images/IMG_5870.jpg" alt="Food"><div class="food-card-ov"><div class="fc-name">Beef Stew</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5871.jpg')"><img src="images/IMG_5871.jpg" alt="Food"><div class="food-card-ov"><div class="fc-name">Mixed Platter</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5907.jpg')"><img src="images/IMG_5907.jpg" alt="Wings"><div class="food-card-ov"><div class="fc-name">Chicken Wings</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5920.jpg')"><img src="images/IMG_5920.jpg" alt="Grilled"><div class="food-card-ov"><div class="fc-name">Grilled Platter</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5945.jpg')"><img src="images/IMG_5945.jpg" alt="Catering"><div class="food-card-ov"><div class="fc-name">Catering Spread</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5984.jpg')"><img src="images/IMG_5984.jpg" alt="Pastries"><div class="food-card-ov"><div class="fc-name">Baked Goods</div></div></div>
+        <div class="food-card" onclick="lb('images/IMG_5872.jpg')"><img src="images/IMG_5872.jpg" alt="Food"><div class="food-card-ov"><div class="fc-name">Traditional Meal</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head c ani"><p class="lbl">Catering Packages</p><h2 class="hdg">Choose Your <em>Package</em></h2></div>
+      <div class="pkg-grid stg">
+        <div class="pkg-card">
+          <div class="pkg-hd"><div class="pkg-nm">Umuntu Package</div><div class="pkg-sub">50 – 100 Guests</div></div>
+          <div class="pkg-bd"><ul class="pkg-feats"><li><span class="pkg-chk">✓</span>1 Meat choice</li><li><span class="pkg-chk">✓</span>2 Starches</li><li><span class="pkg-chk">✓</span>2 Salads</li><li><span class="pkg-chk">✓</span>1 Vegetable</li><li><span class="pkg-chk">✓</span>Serving equipment</li><li><span class="pkg-chk">✓</span>Delivery included</li></ul><a class="btn btn-out-dk pkg-cta" href="https://wa.me/27000000000?text=Hi%20Nwabah!%20Umuntu%20Package%20quote%20please." target="_blank" rel="noopener">Get Quote</a></div>
+        </div>
+        <div class="pkg-card feat">
+          <div class="pkg-hd red"><div class="pkg-nm">Ubuntu Package</div><div class="pkg-sub">100 – 200 Guests · Most Popular</div></div>
+          <div class="pkg-bd"><ul class="pkg-feats"><li><span class="pkg-chk">✓</span>2 Meat choices</li><li><span class="pkg-chk">✓</span>3 Starches</li><li><span class="pkg-chk">✓</span>3 Salads</li><li><span class="pkg-chk">✓</span>2 Vegetables</li><li><span class="pkg-chk">✓</span>Serving staff</li><li><span class="pkg-chk">✓</span>Delivery &amp; setup</li><li><span class="pkg-chk">✓</span>Chafing dishes</li></ul><a class="btn btn-red pkg-cta" href="https://wa.me/27000000000?text=Hi%20Nwabah!%20Ubuntu%20Package%20quote%20please." target="_blank" rel="noopener">Get Quote</a></div>
+        </div>
+        <div class="pkg-card">
+          <div class="pkg-hd"><div class="pkg-nm">Isibaya Package</div><div class="pkg-sub">200+ Guests</div></div>
+          <div class="pkg-bd"><ul class="pkg-feats"><li><span class="pkg-chk">✓</span>3+ Meat choices</li><li><span class="pkg-chk">✓</span>Full starch selection</li><li><span class="pkg-chk">✓</span>Full salad bar</li><li><span class="pkg-chk">✓</span>3 Vegetables</li><li><span class="pkg-chk">✓</span>Full serving team</li><li><span class="pkg-chk">✓</span>Traditional options</li><li><span class="pkg-chk">✓</span>Complete event setup</li></ul><a class="btn btn-out-dk pkg-cta" href="https://wa.me/27000000000?text=Hi%20Nwabah!%20Isibaya%20Package%20quote%20please." target="_blank" rel="noopener">Get Quote</a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div><!-- /CATERING -->
+
+<!-- =========================================================
+     CAKES PAGE
+     ========================================================= -->
+<div class="page" id="pg-cakes">
+  <div class="ph"><div class="ph-bg"><img src="images/IMG_5930.jpg" alt="Custom cakes"></div><div class="ph-cnt"><p class="crumb"><a href="#" onclick="go('home')">Home</a> / Cakes</p><h1>Custom <em>Cakes</em></h1><p>Handcrafted with love — from wedding tiers to kids' themed masterpieces.</p></div></div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head ani"><p class="lbl">Cake Portfolio</p><h2 class="hdg">Every Cake is a <em>Masterpiece</em></h2><p class="desc">Designed to match your vision, crafted with precision and baked with care.</p></div>
+      <div class="cakes-grid stg">
+        <div class="cake-card" onclick="lb('images/IMG_5930.jpg')"><img src="images/IMG_5930.jpg" alt="Heineken cake"><div class="cake-lbl">Beer Lover Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5924.jpg')"><img src="images/IMG_5924.jpg" alt="Cake"><div class="cake-lbl">Custom Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5925.jpg')"><img src="images/IMG_5925.jpg" alt="Cake"><div class="cake-lbl">Birthday Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5926.jpg')"><img src="images/IMG_5926.jpg" alt="Cake"><div class="cake-lbl">Themed Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5927.jpg')"><img src="images/IMG_5927.jpg" alt="Cake"><div class="cake-lbl">Celebration Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5928.jpg')"><img src="images/IMG_5928.jpg" alt="Cake"><div class="cake-lbl">Custom Design</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5929.jpg')"><img src="images/IMG_5929.jpg" alt="Cake"><div class="cake-lbl">Special Occasion</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5931.jpg')"><img src="images/IMG_5931.jpg" alt="Cake"><div class="cake-lbl">Layered Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5932.jpg')"><img src="images/IMG_5932.jpg" alt="Cake"><div class="cake-lbl">Birthday Special</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5933.jpg')"><img src="images/IMG_5933.jpg" alt="Cake"><div class="cake-lbl">Wedding Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5934.jpg')"><img src="images/IMG_5934.jpg" alt="Cake"><div class="cake-lbl">Tiered Cake</div></div>
+        <div class="cake-card" onclick="lb('images/IMG_5984.jpg')"><img src="images/IMG_5984.jpg" alt="Pastries"><div class="cake-lbl">Mini Pastries</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-cream">
+    <div class="wrap">
+      <div class="sec-head c ani"><p class="lbl">Cake Types</p><h2 class="hdg">Cake <em>Categories</em></h2></div>
+      <div class="food-grid stg">
+        <div class="food-card" style="aspect-ratio:1;background:var(--charcoal);cursor:default"><div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:.7rem;padding:1.5rem;text-align:center"><span style="font-size:2.4rem">💒</span><div style="font-family:var(--font-d);font-size:1.15rem;color:var(--cream)">Wedding Cakes</div><div style="font-size:.8rem;color:oklch(70% .01 70)">Elegant multi-tiered creations</div></div></div>
+        <div class="food-card" style="aspect-ratio:1;background:var(--earth);cursor:default"><div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:.7rem;padding:1.5rem;text-align:center"><span style="font-size:2.4rem">🎂</span><div style="font-family:var(--font-d);font-size:1.15rem;color:var(--cream)">Birthday Cakes</div><div style="font-size:.8rem;color:oklch(74% .01 70)">Custom designs for all ages</div></div></div>
+        <div class="food-card" style="aspect-ratio:1;background:var(--ember);cursor:default"><div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:.7rem;padding:1.5rem;text-align:center"><span style="font-size:2.4rem">🎓</span><div style="font-family:var(--font-d);font-size:1.15rem;color:var(--white)">Graduation Cakes</div><div style="font-size:.8rem;color:oklch(86% 0 0)">Celebrate academic milestones</div></div></div>
+        <div class="food-card" style="aspect-ratio:1;background:oklch(34% .07 72);cursor:default"><div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:.7rem;padding:1.5rem;text-align:center"><span style="font-size:2.4rem">🍺</span><div style="font-family:var(--font-d);font-size:1.15rem;color:var(--cream)">Beer Lover Cakes</div><div style="font-size:.8rem;color:oklch(78% 0 0)">Custom branded beer-themed cakes</div></div></div>
+        <div class="food-card" style="aspect-ratio:1;background:oklch(36% .055 240);cursor:default"><div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:.7rem;padding:1.5rem;text-align:center"><span style="font-size:2.4rem">🕷️</span><div style="font-family:var(--font-d);font-size:1.15rem;color:var(--white)">Kids Themed Cakes</div><div style="font-size:.8rem;color:oklch(80% 0 0)">Spiderman, superheroes &amp; more!</div></div></div>
+        <div class="food-card" style="aspect-ratio:1;background:oklch(30% .04 280);cursor:default"><div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:.7rem;padding:1.5rem;text-align:center"><span style="font-size:2.4rem">✨</span><div style="font-family:var(--font-d);font-size:1.15rem;color:var(--cream)">Custom Designs</div><div style="font-size:.8rem;color:oklch(75% .01 70)">Any theme, any occasion, any vision</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-earth">
+    <div class="wrap wrap-narrow">
+      <div class="sec-head c ani"><p class="lbl" style="color:var(--gold)">Order Your Cake</p><h2 class="hdg" style="color:var(--cream)">Request a <em>Quote</em></h2></div>
+      <div class="frm ani">
+        <h3>Cake Order Form</h3>
+        <div class="f-row">
+          <div class="f-grp"><label>Your Name</label><input type="text" placeholder="Full name" required></div>
+          <div class="f-grp"><label>Phone Number</label><input type="tel" placeholder="+27..."></div>
+        </div>
+        <div class="f-grp"><label>Event Date</label><input type="date" required></div>
+        <div class="f-row">
+          <div class="f-grp"><label>Cake Type</label><select><option>Wedding Cake</option><option>Birthday Cake</option><option>Graduation Cake</option><option>Kids Themed Cake</option><option>Beer Lover Cake</option><option>Custom Design</option></select></div>
+          <div class="f-grp"><label>Number of Tiers</label><select><option>1 Tier</option><option>2 Tiers</option><option>3 Tiers</option><option>4+ Tiers</option></select></div>
+        </div>
+        <div class="f-grp"><label>Flavour</label><select><option>Vanilla</option><option>Chocolate</option><option>Red Velvet</option><option>Lemon</option><option>Strawberry</option><option>Custom / Mixed</option></select></div>
+        <div class="f-grp"><label>Design Description</label><textarea placeholder="Describe your dream cake — colours, theme, special requests..."></textarea></div>
+        <div class="f-sub">
+          <button class="btn btn-red" onclick="formSub()">Send Cake Order</button>
+          <a class="btn btn-wa" href="https://wa.me/27000000000?text=Hi%20Nwabah!%20I%27d%20like%20to%20order%20a%20custom%20cake%20please." target="_blank" rel="noopener">Order via WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div><!-- /CAKES -->
+
+<!-- =========================================================
+     EVENTS PAGE
+     ========================================================= -->
+<div class="page" id="pg-events">
+  <div class="ph"><div class="ph-bg"><img src="images/IMG_5881.jpg" alt="Events"></div><div class="ph-cnt"><p class="crumb"><a href="#" onclick="go('home')">Home</a> / Events &amp; Decorations</p><h1>Events &amp; <em>Decorations</em></h1><p>Full-service event planning, decoration, and coordination for every milestone.</p></div></div>
+
+  <section class="sec">
+    <div class="wrap-wide">
+      <div class="sec-head ani"><p class="lbl">Event Portfolio</p><h2 class="hdg">We Bring Your <em>Vision to Life</em></h2></div>
+      <div class="bento stg">
+        <div class="bento-card c2" onclick="lb('images/IMG_5881.jpg')"><img src="images/IMG_5881.jpg" alt="Birthday party"><div class="bento-ov"><div class="bento-tag">Birthday Parties</div><div class="bento-ttl">Balloon Décor &amp; Full Setup</div></div></div>
+        <div class="bento-card" onclick="lb('images/IMG_5882.jpg')"><img src="images/IMG_5882.jpg" alt="Ceremony"><div class="bento-ov"><div class="bento-tag">Umembeso</div><div class="bento-ttl">Traditional Ceremony Setup</div></div></div>
+        <div class="bento-card" onclick="lb('images/IMG_5883.jpg')"><img src="images/IMG_5883.jpg" alt="Kids party"><div class="bento-ov"><div class="bento-tag">Kids Parties</div><div class="bento-ttl">Fun &amp; Colourful Themes</div></div></div>
+        <div class="bento-card" onclick="lb('images/IMG_5884.jpg')"><img src="images/IMG_5884.jpg" alt="Wedding"><div class="bento-ov"><div class="bento-tag">Weddings</div><div class="bento-ttl">Elegant Wedding Décor</div></div></div>
+        <div class="bento-card" onclick="lb('images/IMG_5886.jpg')"><img src="images/IMG_5886.jpg" alt="Event"><div class="bento-ov"><div class="bento-tag">All Events</div><div class="bento-ttl">Custom Event Experiences</div></div></div>
+        <div class="bento-card" onclick="lb('images/IMG_5887.jpg')"><img src="images/IMG_5887.jpg" alt="Baby shower"><div class="bento-ov"><div class="bento-tag">Baby Showers</div><div class="bento-ttl">Sweet Baby Shower Themes</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-cream">
+    <div class="wrap">
+      <div class="sec-head c ani"><p class="lbl">Decor Services</p><h2 class="hdg">What We <em>Provide</em></h2></div>
+      <div class="why-grid stg">
+        <div class="why-item"><span class="why-ico">🎈</span><h3 class="why-ttl">Balloon Styling</h3><p class="why-txt" style="color:var(--text-lt)">Balloon arches, columns, garlands, and organic balloon walls for any theme.</p></div>
+        <div class="why-item"><span class="why-ico">🌸</span><h3 class="why-ttl">Floral Arrangements</h3><p class="why-txt" style="color:var(--text-lt)">Fresh and artificial floral centrepieces and arrangements.</p></div>
+        <div class="why-item"><span class="why-ico">🪑</span><h3 class="why-ttl">Tables &amp; Chairs</h3><p class="why-txt" style="color:var(--text-lt)">Full table setup, chair covers, and venue layout for all guest sizes.</p></div>
+        <div class="why-item"><span class="why-ico">🏕️</span><h3 class="why-ttl">Tents &amp; Canopies</h3><p class="why-txt" style="color:var(--text-lt)">Tent hire and setup for outdoor events, rain or shine.</p></div>
+        <div class="why-item"><span class="why-ico">🖼️</span><h3 class="why-ttl">Backdrops</h3><p class="why-txt" style="color:var(--text-lt)">Custom printed and fabric backdrops for photo walls and stages.</p></div>
+        <div class="why-item"><span class="why-ico">💡</span><h3 class="why-ttl">Lighting</h3><p class="why-txt" style="color:var(--text-lt)">Ambient lighting, fairy lights, and festoon lighting to set the mood.</p></div>
+        <div class="why-item"><span class="why-ico">🎪</span><h3 class="why-ttl">Stage Setup</h3><p class="why-txt" style="color:var(--text-lt)">Dedicated stage décor for speakers, photos, and focal points.</p></div>
+        <div class="why-item"><span class="why-ico">🏰</span><h3 class="why-ttl">Jumping Castles</h3><p class="why-txt" style="color:var(--text-lt)">Kids jumping castle hire available for birthday parties and events.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-dark" style="text-align:center">
+    <div class="wrap wrap-narrow ani">
+      <p class="lbl lbl-dark">Ready to Plan?</p>
+      <h2 class="hdg" style="color:var(--cream)">Let's Create Your <em>Dream Event</em></h2>
+      <p style="color:oklch(73% .01 70);margin-bottom:2.4rem;font-size:.97rem;line-height:1.75;max-width:50ch;margin-left:auto;margin-right:auto">From small family gatherings to large weddings — contact us to discuss your event needs and get a personalised quote.</p>
+      <div style="display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-red" onclick="go('booking')">Book Now</button>
+        <a class="btn btn-wa" href="https://wa.me/27000000000?text=Hi%20Nwabah!%20I%27d%20like%20to%20enquire%20about%20event%20decorations%20please." target="_blank" rel="noopener">WhatsApp Enquiry</a>
+      </div>
+    </div>
+  </section>
+</div><!-- /EVENTS -->
+
+<!-- =========================================================
+     GALLERY PAGE
+     ========================================================= -->
+<div class="page" id="pg-gallery">
+  <div class="ph"><div class="ph-bg"><img src="images/IMG_5920.jpg" alt="Gallery"></div><div class="ph-cnt"><p class="crumb"><a href="#" onclick="go('home')">Home</a> / Gallery</p><h1>Our <em>Gallery</em></h1><p>A visual journey through years of delicious food, beautiful events, and unforgettable celebrations.</p></div></div>
+
+  <section class="sec">
+    <div class="wrap-wide">
+      <div class="gal-filter">
+        <button class="f-btn on" onclick="galFilter('all',this)">All</button>
+        <button class="f-btn" onclick="galFilter('food',this)">🍽 Food</button>
+        <button class="f-btn" onclick="galFilter('cakes',this)">🎂 Cakes</button>
+        <button class="f-btn" onclick="galFilter('events',this)">🎉 Events</button>
+        <button class="f-btn" onclick="galFilter('braai',this)">🔥 Braai</button>
+        <button class="f-btn" onclick="galFilter('catering',this)">🍱 Catering</button>
+      </div>
+      <div class="gal-grid">
+        <div class="gal-item food" onclick="lb('images/IMG_5868.jpg')"><img src="images/IMG_5868.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5869.jpg')"><img src="images/IMG_5869.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5870.jpg')"><img src="images/IMG_5870.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5871.jpg')"><img src="images/IMG_5871.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5872.jpg')"><img src="images/IMG_5872.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5873.jpg')"><img src="images/IMG_5873.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5874.jpg')"><img src="images/IMG_5874.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5875.jpg')"><img src="images/IMG_5875.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5876.jpg')"><img src="images/IMG_5876.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5877.jpg')"><img src="images/IMG_5877.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5878.jpg')"><img src="images/IMG_5878.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5879.jpg')"><img src="images/IMG_5879.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5880.jpg')"><img src="images/IMG_5880.jpg" alt="Food" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5907.jpg')"><img src="images/IMG_5907.jpg" alt="Wings" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5920.jpg')"><img src="images/IMG_5920.jpg" alt="Grilled" loading="lazy"></div>
+        <div class="gal-item food" onclick="lb('images/IMG_5984.jpg')"><img src="images/IMG_5984.jpg" alt="Pastries" loading="lazy"></div>
+        <div class="gal-item events" onclick="lb('images/IMG_5881.jpg')"><img src="images/IMG_5881.jpg" alt="Event" loading="lazy"></div>
+        <div class="gal-item events" onclick="lb('images/IMG_5882.jpg')"><img src="images/IMG_5882.jpg" alt="Event" loading="lazy"></div>
+        <div class="gal-item events" onclick="lb('images/IMG_5883.jpg')"><img src="images/IMG_5883.jpg" alt="Event" loading="lazy"></div>
+        <div class="gal-item events" onclick="lb('images/IMG_5884.jpg')"><img src="images/IMG_5884.jpg" alt="Event" loading="lazy"></div>
+        <div class="gal-item events" onclick="lb('images/IMG_5885.jpg')"><img src="images/IMG_5885.jpg" alt="Event" loading="lazy"></div>
+        <div class="gal-item events" onclick="lb('images/IMG_5886.jpg')"><img src="images/IMG_5886.jpg" alt="Event" loading="lazy"></div>
+        <div class="gal-item events" onclick="lb('images/IMG_5887.jpg')"><img src="images/IMG_5887.jpg" alt="Event" loading="lazy"></div>
+        <div class="gal-item events" onclick="lb('images/IMG_5888.jpg')"><img src="images/IMG_5888.jpg" alt="Event" loading="lazy"></div>
+        <div class="gal-item events" onclick="lb('images/IMG_5889.jpg')"><img src="images/IMG_5889.jpg" alt="Event" loading="lazy"></div>
+        <div class="gal-item events" onclick="lb('images/IMG_5890.jpg')"><img src="images/IMG_5890.jpg" alt="Event" loading="lazy"></div>
+        <div class="gal-item cakes" onclick="lb('images/IMG_5930.jpg')"><img src="images/IMG_5930.jpg" alt="Cake" loading="lazy"></div>
+        <div class="gal-item cakes" onclick="lb('images/IMG_5924.jpg')"><img src="images/IMG_5924.jpg" alt="Cake" loading="lazy"></div>
+        <div class="gal-item cakes" onclick="lb('images/IMG_5925.jpg')"><img src="images/IMG_5925.jpg" alt="Cake" loading="lazy"></div>
+        <div class="gal-item cakes" onclick="lb('images/IMG_5926.jpg')"><img src="images/IMG_5926.jpg" alt="Cake" loading="lazy"></div>
+        <div class="gal-item cakes" onclick="lb('images/IMG_5927.jpg')"><img src="images/IMG_5927.jpg" alt="Cake" loading="lazy"></div>
+        <div class="gal-item cakes" onclick="lb('images/IMG_5928.jpg')"><img src="images/IMG_5928.jpg" alt="Cake" loading="lazy"></div>
+        <div class="gal-item cakes" onclick="lb('images/IMG_5929.jpg')"><img src="images/IMG_5929.jpg" alt="Cake" loading="lazy"></div>
+        <div class="gal-item cakes" onclick="lb('images/IMG_5931.jpg')"><img src="images/IMG_5931.jpg" alt="Cake" loading="lazy"></div>
+        <div class="gal-item cakes" onclick="lb('images/IMG_5932.jpg')"><img src="images/IMG_5932.jpg" alt="Cake" loading="lazy"></div>
+        <div class="gal-item cakes" onclick="lb('images/IMG_5933.jpg')"><img src="images/IMG_5933.jpg" alt="Cake" loading="lazy"></div>
+        <div class="gal-item braai" onclick="lb('images/IMG_5977.jpg')"><img src="images/IMG_5977.jpg" alt="Braai" loading="lazy"></div>
+        <div class="gal-item braai" onclick="lb('images/IMG_5978.jpg')"><img src="images/IMG_5978.jpg" alt="Braai" loading="lazy"></div>
+        <div class="gal-item braai" onclick="lb('images/IMG_5979.jpg')"><img src="images/IMG_5979.jpg" alt="Braai" loading="lazy"></div>
+        <div class="gal-item braai" onclick="lb('images/IMG_5980.jpg')"><img src="images/IMG_5980.jpg" alt="Braai" loading="lazy"></div>
+        <div class="gal-item braai" onclick="lb('images/IMG_5981.jpg')"><img src="images/IMG_5981.jpg" alt="Braai" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5945.jpg')"><img src="images/IMG_5945.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5946.jpg')"><img src="images/IMG_5946.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5947.jpg')"><img src="images/IMG_5947.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5948.jpg')"><img src="images/IMG_5948.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5949.jpg')"><img src="images/IMG_5949.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5950.jpg')"><img src="images/IMG_5950.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5951.jpg')"><img src="images/IMG_5951.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5952.jpg')"><img src="images/IMG_5952.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5953.jpg')"><img src="images/IMG_5953.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5954.jpg')"><img src="images/IMG_5954.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5955.jpg')"><img src="images/IMG_5955.jpg" alt="Catering" loading="lazy"></div>
+        <div class="gal-item catering" onclick="lb('images/IMG_5956.jpg')"><img src="images/IMG_5956.jpg" alt="Catering" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+</div><!-- /GALLERY -->
+
+<!-- =========================================================
+     MENU PAGE
+     ========================================================= -->
+<div class="page" id="pg-menu">
+  <div class="ph"><div class="ph-bg"><img src="images/IMG_5868.jpg" alt="Menu"></div><div class="ph-cnt"><p class="crumb"><a href="#" onclick="go('home')">Home</a> / Weekly Menu</p><h1>Weekly <em>Menu</em></h1><p>Fresh, homemade meals available daily. Updated every week — order by WhatsApp.</p></div></div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div style="background:var(--ember);color:#fff;padding:1rem 1.4rem;border-radius:6px;margin-bottom:2.2rem;display:flex;gap:.9rem;align-items:center;flex-wrap:wrap">
+        <span style="font-size:1.4rem">📋</span>
+        <div><strong style="display:block;font-size:.88rem">Menu updated weekly</strong><span style="font-size:.8rem;opacity:.9">WhatsApp us for current availability, prices, and to place your order.</span></div>
+        <a class="btn btn-wa" href="https://wa.me/27000000000?text=Hi%20Nwabah!%20Please%20send%20me%20this%20week%27s%20menu." target="_blank" rel="noopener" style="margin-left:auto">Get This Week's Menu</a>
+      </div>
+      <div class="sec-head ani"><p class="lbl">Today's Menu</p><h2 class="hdg">Weekly <em>Specials</em></h2></div>
+      <div class="menu-tabs">
+        <button class="m-tab on" onclick="mTab(this,'wk-meat')">🥩 Meat</button>
+        <button class="m-tab" onclick="mTab(this,'wk-starch')">🍚 Starches</button>
+        <button class="m-tab" onclick="mTab(this,'wk-veg')">🥦 Vegetables</button>
+        <button class="m-tab" onclick="mTab(this,'wk-salad')">🥗 Salads</button>
+        <button class="m-tab" onclick="mTab(this,'wk-braai')">🔥 Braai Specials</button>
+      </div>
+      <div class="m-panel on" id="mp-wk-meat">
+        <div class="m-item"><div class="m-item-n">Beef Curry</div><div class="m-item-p" style="color:var(--ember)">● Available Today</div></div>
+        <div class="m-item"><div class="m-item-n">Chicken Stew</div><div class="m-item-p" style="color:var(--ember)">● Available Today</div></div>
+        <div class="m-item"><div class="m-item-n">Coated Fish</div><div class="m-item-p" style="color:var(--ember)">● Available Today</div></div>
+        <div class="m-item"><div class="m-item-n">Roast Chicken</div><div class="m-item-p" style="color:var(--ember)">● Available Today</div></div>
+        <div class="m-item"><div class="m-item-n">Beef Tripe</div><div class="m-item-p" style="color:var(--ember)">● Available Today</div></div>
+        <div class="m-item"><div class="m-item-n">Fried Fish</div><div class="m-item-p" style="color:var(--ember)">● Available Today</div></div>
+      </div>
+      <div class="m-panel" id="mp-wk-starch">
+        <div class="m-item"><div class="m-item-n">Yellow Rice with Lentils</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Creamy Samp</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Savoury Rice</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Isigwaqane</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Spicy Rice</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+      </div>
+      <div class="m-panel" id="mp-wk-veg">
+        <div class="m-item"><div class="m-item-n">Butternut with Cinnamon</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Glazed Carrots</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Green Beans &amp; Potatoes</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Braised Cabbage</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Veg Stir Fry</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+      </div>
+      <div class="m-panel" id="mp-wk-salad">
+        <div class="m-item"><div class="m-item-n">Chakalaka</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Coleslaw</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Creamy Potato Salad</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Three Bean Salad</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+        <div class="m-item"><div class="m-item-n">Chutney Beetroot</div><div class="m-item-p" style="color:var(--ember)">● Available</div></div>
+      </div>
+      <div class="m-panel" id="mp-wk-braai">
+        <div class="m-item" style="border-left:3px solid var(--ember)"><div style="font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ember);font-weight:700;margin-bottom:.25rem">🔥 FRIDAY SPECIAL</div><div class="m-item-n">Quarter Chicken &amp; Chips</div><div class="m-item-p" style="color:var(--ember)">● Fri &amp; Weekend Only</div></div>
+        <div class="m-item" style="border-left:3px solid var(--ember)"><div style="font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ember);font-weight:700;margin-bottom:.25rem">🔥 WEEKEND SPECIAL</div><div class="m-item-n">Half Chicken &amp; Chips</div><div class="m-item-p" style="color:var(--ember)">● Fri &amp; Weekend Only</div></div>
+        <div class="m-item"><div class="m-item-n">Full Braai Chicken</div><div class="m-item-p" style="color:var(--ember)">● Weekend Only</div></div>
+        <div class="m-item"><div class="m-item-n">Family Braai Pack</div><div class="m-item-p" style="color:var(--ember)">● Weekend Only</div></div>
+      </div>
+    </div>
+  </section>
+</div><!-- /MENU -->
+
+<!-- =========================================================
+     BOOKING PAGE
+     ========================================================= -->
+<div class="page" id="pg-booking">
+  <div class="ph"><div class="ph-bg"><img src="images/IMG_5945.jpg" alt="Book Now"></div><div class="ph-cnt"><p class="crumb"><a href="#" onclick="go('home')">Home</a> / Book Now</p><h1>Book &amp; <em>Enquire</em></h1><p>Fill in the form below and we'll be in touch within 24 hours to plan your perfect event.</p></div></div>
+
+  <section class="sec sec-dark">
+    <div class="wrap">
+      <div class="bk-grid">
+        <div class="bk-info">
+          <p class="lbl lbl-dark">Get in Touch</p>
+          <h2>Plan Your <em style="font-style:italic">Perfect Event</em></h2>
+          <p>Whether it's catering for 50 or 500 guests, a custom cake, or full event decoration — we're here to make your celebration extraordinary.</p>
+          <div class="ct-links">
+            <a class="ct-link" href="https://wa.me/27000000000" target="_blank" rel="noopener"><span class="ct-ico">💬</span><div><div class="ct-lbl">WhatsApp</div><div class="ct-val">Chat with us directly</div></div></a>
+            <a class="ct-link" href="tel:+27000000000"><span class="ct-ico">📞</span><div><div class="ct-lbl">Call Us</div><div class="ct-val">+27 000 000 0000</div></div></a>
+            <a class="ct-link" href="mailto:info@nwabahevents.co.za"><span class="ct-ico">✉️</span><div><div class="ct-lbl">Email</div><div class="ct-val">info@nwabahevents.co.za</div></div></a>
+            <a class="ct-link" href="https://www.facebook.com/share/18sAMaX6fG/?mibextid=wwXIfr" target="_blank" rel="noopener"><span class="ct-ico">📘</span><div><div class="ct-lbl">Facebook</div><div class="ct-val">Nwabah Events and Kitchen</div></div></a>
+            <div class="ct-link" style="cursor:default"><span class="ct-ico">📍</span><div><div class="ct-lbl">Address</div><div class="ct-val">D 1447, Ntonto Zulu Dr<br>Umlazi D Section, Durban 4031</div></div></div>
+          </div>
+        </div>
+        <div class="frm ani">
+          <h3>Event Booking &amp; Enquiry</h3>
+          <div class="f-row">
+            <div class="f-grp"><label>Full Name *</label><input type="text" placeholder="Your full name" required></div>
+            <div class="f-grp"><label>Phone Number *</label><input type="tel" placeholder="+27..." required></div>
+          </div>
+          <div class="f-row">
+            <div class="f-grp"><label>Email Address</label><input type="email" placeholder="your@email.com"></div>
+            <div class="f-grp"><label>Event Date *</label><input type="date" required></div>
+          </div>
+          <div class="f-grp"><label>Event Address / Venue</label><input type="text" placeholder="Where is the event?"></div>
+          <div class="f-row">
+            <div class="f-grp"><label>Event Type *</label><select required><option value="">Select event type</option><option>Wedding</option><option>Umembeso / Traditional Ceremony</option><option>Birthday Party</option><option>Graduation</option><option>Kids Party</option><option>Baby Shower</option><option>Community Event</option><option>Corporate Function</option><option>Other</option></select></div>
+            <div class="f-grp"><label>Number of Guests</label><select><option>Under 50</option><option>50 – 100</option><option>100 – 200</option><option>200 – 300</option><option>300+</option></select></div>
+          </div>
+          <div class="f-grp"><label>Services Needed</label><select><option>Catering Only</option><option>Cakes Only</option><option>Event Decoration Only</option><option>Catering + Cakes</option><option>Catering + Decoration</option><option>Full Package (Catering + Cakes + Decoration)</option><option>Chicken Dust / Braai Only</option><option>Other</option></select></div>
+          <div class="f-grp"><label>Budget Range</label><select><option>Under R5,000</option><option>R5,000 – R10,000</option><option>R10,000 – R20,000</option><option>R20,000 – R50,000</option><option>R50,000+</option><option>Prefer not to say</option></select></div>
+          <div class="f-grp"><label>Tell Us About Your Event</label><textarea placeholder="Describe your event, special requests, or anything we should know..."></textarea></div>
+          <div class="f-sub">
+            <button class="btn btn-red" onclick="formSub()">Submit Enquiry</button>
+            <a class="btn btn-wa" href="https://wa.me/27000000000?text=Hi%20Nwabah!%20I%27d%20like%20to%20book%20catering%2Fevents%20services%20please." target="_blank" rel="noopener">WhatsApp Instead</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="sec-head c ani"><p class="lbl">FAQ</p><h2 class="hdg">Frequently Asked <em>Questions</em></h2></div>
+      <div class="faq-list">
+        <div class="faq-item"><button class="faq-q" onclick="faq(this)">How far in advance should I book catering? <span class="faq-ic">+</span></button><div class="faq-ans">We recommend booking 2–4 weeks in advance for small events, and 1–3 months for weddings. Weekend and holiday bookings fill up quickly, so the earlier the better.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="faq(this)">Do you deliver to all areas in Durban? <span class="faq-ic">+</span></button><div class="faq-ans">Yes! We deliver across Umlazi, surrounding townships, and greater Durban. Delivery fees may apply depending on distance. Contact us for specific delivery quotes.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="faq(this)">Can I customise the menu for my event? <span class="faq-ic">+</span></button><div class="faq-ans">Absolutely. WhatsApp us for our current menu and options. We're always happy to discuss customised menus for specific event needs and dietary requirements.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="faq(this)">How do I order the Friday Chicken Dust Special? <span class="faq-ic">+</span></button><div class="faq-ans">Simply WhatsApp us. Specials are available every Friday and weekend while stocks last. We recommend ordering early on Friday mornings to secure your portion.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="faq(this)">Do you do cake tasting before ordering? <span class="faq-ic">+</span></button><div class="faq-ans">Yes, cake tasting can be arranged for larger orders such as wedding cakes. Contact us to schedule a tasting session at our kitchen in Umlazi D Section.</div></div>
+        <div class="faq-item"><button class="faq-q" onclick="faq(this)">What payment methods do you accept? <span class="faq-ic">+</span></button><div class="faq-ans">We accept EFT (bank transfer), cash, and SnapScan. A deposit is required to confirm your booking, with the balance due on or before the event day.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="loc-grid">
+    <div class="loc-info">
+      <p class="lbl">Location</p>
+      <h2>Come <em style="font-style:italic;color:var(--gold-lt)">Visit Us</em></h2>
+      <div class="loc-det"><span class="loc-ico">📍</span><div><div class="loc-lbl">Address</div><p class="loc-val">D 1447, Ntonto Zulu Dr<br>Umlazi D Section, Durban 4031<br>KwaZulu-Natal, South Africa<br><em>(Carwash at the Red Container)</em></p></div></div>
+      <div class="loc-det"><span class="loc-ico">🕒</span><div><div class="loc-lbl">Hours</div><div class="hrs"><div class="hr"><strong>Mon–Fri</strong>8am – 6pm</div><div class="hr"><strong>Saturday</strong>7am – 8pm</div><div class="hr"><strong>Sunday</strong>8am – 5pm</div></div></div></div>
+    </div>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3461.05!2d30.9068!3d-29.9690!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ef7a9b9b9b9b9b9%3A0x0!2zMjnCsDU4JzA4LjQiUyAzMMKwNTQnMjQuNSJF!5e0!3m2!1sen!2sza!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Nwabah Kitchen Location"></iframe>
+    </div>
+  </div>
+</div><!-- /BOOKING -->
+
+<!-- NEWSLETTER -->
+<div class="nl ani">
+  <h2>Stay Updated with <em style="font-style:italic">Weekly Specials</em></h2>
+  <p>Get our weekly menu, specials, and promotions directly to your inbox.</p>
+  <form class="nl-form" onsubmit="nlSub(event)">
+    <input type="email" placeholder="Enter your email address" required>
+    <button type="submit">Subscribe</button>
+  </form>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <img src="images/logo.jpg" alt="Nwabah Events and Kitchen">
+      <p>Serving the Umlazi community and greater KwaZulu-Natal with exceptional food, beautiful events, and custom cakes since 2014.</p>
+      <div class="ft-social">
+        <a class="soc" href="https://www.facebook.com/share/18sAMaX6fG/?mibextid=wwXIfr" target="_blank" rel="noopener" aria-label="Facebook" style="font-weight:700;font-size:.9rem">f</a>
+        <a class="soc" href="https://wa.me/27000000000" target="_blank" rel="noopener" aria-label="WhatsApp" style="font-weight:700;font-size:.78rem">WA</a>
+        <a class="soc" href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" style="font-size:.82rem">&#9711;</a>
+      </div>
+    </div>
+    <div class="ft-col"><h4>Services</h4><a href="#" onclick="go('catering')">Catering &amp; Food</a><a href="#" onclick="go('cakes')">Custom Cakes</a><a href="#" onclick="go('events')">Events &amp; Décor</a><a href="#" onclick="go('menu')">Chicken Dust Specials</a><a href="#" onclick="go('menu')">Weekly Menu</a></div>
+    <div class="ft-col"><h4>Company</h4><a href="#" onclick="go('about')">About Us</a><a href="#" onclick="go('gallery')">Gallery</a><a href="#" onclick="go('booking')">Book Now</a><a href="#" onclick="go('booking')">FAQ</a><a href="https://www.facebook.com/share/18sAMaX6fG/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook Page</a></div>
+    <div class="ft-col"><h4>Contact</h4><a href="https://wa.me/27000000000" target="_blank" rel="noopener">WhatsApp Us</a><a href="tel:+27000000000">+27 000 000 0000</a><a href="mailto:info@nwabahevents.co.za">info@nwabahevents.co.za</a><p style="font-size:.82rem;color:oklch(50% .01 70);margin-top:.5rem">D 1447, Ntonto Zulu Dr<br>Umlazi D Section, Durban 4031</p></div>
+  </div>
+  <div class="ft-bot">
+    <p>&copy; 2024 Nwabah Events and Kitchen. All rights reserved. Made with ❤️ for Umlazi.</p>
+    <p>Catering · Cakes · Events · Umlazi, KwaZulu-Natal</p>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lbox" onclick="lbClose(event)">
+  <img class="lb-img" id="lbImg" src="" alt="Gallery image">
+  <button class="lb-cls" onclick="closeLb()" aria-label="Close">✕</button>
+  <button class="lb-prev" onclick="lbNav(-1)" aria-label="Previous">‹</button>
+  <button class="lb-next" onclick="lbNav(1)" aria-label="Next">›</button>
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a class="wa-float" href="https://wa.me/27000000000?text=Hi%20Nwabah!%20I%27d%20like%20to%20enquire%20about%20your%20services." target="_blank" rel="noopener" aria-label="WhatsApp Nwabah">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- BACK TO TOP -->
+<button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<script>
+// PAGE NAVIGATION
+function go(name){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.remove('active'));
+  const pg=document.getElementById('pg-'+name);
+  if(pg)pg.classList.add('active');
+  const nl=document.getElementById('nl-'+name);
+  if(nl)nl.classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+  setTimeout(observe,80);
+}
+
+// HERO SLIDER
+let cur=0;
+const slides=document.querySelectorAll('.hero-slide');
+const hd=document.getElementById('hd');
+slides.forEach((_,i)=>{
+  const d=document.createElement('button');
+  d.className='hero-dot'+(i===0?' on':'');
+  d.setAttribute('aria-label','Slide '+(i+1));
+  d.onclick=()=>goSlide(i);
+  hd.appendChild(d);
+});
+function goSlide(n){
+  slides[cur].classList.remove('on');
+  hd.children[cur].classList.remove('on');
+  cur=(n+slides.length)%slides.length;
+  slides[cur].classList.add('on');
+  hd.children[cur].classList.add('on');
+}
+setInterval(()=>goSlide(cur+1),5000);
+
+// NAV SCROLL
+const navEl=document.getElementById('nav');
+const bttEl=document.getElementById('btt');
+window.addEventListener('scroll',()=>{
+  navEl.classList.toggle('scrolled',window.scrollY>55);
+  bttEl.classList.toggle('show',window.scrollY>300);
+},{passive:true});
+
+// HAMBURGER
+const ham=document.getElementById('ham');
+const mob=document.getElementById('mob');
+ham.onclick=()=>{
+  mob.classList.toggle('open');
+  const sp=ham.querySelectorAll('span');
+  if(mob.classList.contains('open')){
+    sp[0].style.transform='rotate(45deg) translate(5px,5px)';
+    sp[1].style.opacity='0';
+    sp[2].style.transform='rotate(-45deg) translate(5px,-5px)';
+  }else{sp.forEach(s=>{s.style.transform='';s.style.opacity='';})}
+};
+mob.addEventListener('click',e=>{if(e.target===mob)closeM()});
+function closeM(){
+  mob.classList.remove('open');
+  ham.querySelectorAll('span').forEach(s=>{s.style.transform='';s.style.opacity='';});
+}
+
+// MENU TABS
+function mTab(btn,id){
+  const sec=btn.closest('section');
+  sec.querySelectorAll('.m-tab').forEach(t=>t.classList.remove('on'));
+  sec.querySelectorAll('.m-panel').forEach(p=>p.classList.remove('on'));
+  btn.classList.add('on');
+  const p=document.getElementById('mp-'+id);
+  if(p)p.classList.add('on');
+}
+
+// GALLERY FILTER
+function galFilter(cat,btn){
+  document.querySelectorAll('.f-btn').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('.gal-item').forEach(item=>{
+    if(cat==='all'||item.classList.contains(cat))item.classList.remove('hide');
+    else item.classList.add('hide');
+  });
+}
+
+// LIGHTBOX
+let lbImgs=[],lbCur=0;
+function lb(src){
+  const ap=document.querySelector('.page.active');
+  lbImgs=Array.from(ap.querySelectorAll('img[src^="images/"]')).map(i=>i.getAttribute('src'));
+  lbCur=lbImgs.indexOf(src);
+  if(lbCur<0){lbCur=0;lbImgs=[src];}
+  document.getElementById('lbImg').src=lbImgs[lbCur];
+  document.getElementById('lbox').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeLb(){document.getElementById('lbox').classList.remove('open');document.body.style.overflow='';}
+function lbClose(e){if(e.target===document.getElementById('lbox'))closeLb();}
+function lbNav(d){lbCur=(lbCur+d+lbImgs.length)%lbImgs.length;document.getElementById('lbImg').src=lbImgs[lbCur];}
+document.addEventListener('keydown',e=>{
+  if(!document.getElementById('lbox').classList.contains('open'))return;
+  if(e.key==='Escape')closeLb();
+  if(e.key==='ArrowRight')lbNav(1);
+  if(e.key==='ArrowLeft')lbNav(-1);
+});
+
+// FAQ
+function faq(btn){btn.parentElement.classList.toggle('open');}
+
+// SCROLL ANIMATIONS
+function observe(){
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target);}});
+  },{threshold:.12});
+  document.querySelectorAll('.page.active .ani:not(.vis),.page.active .stg:not(.vis)').forEach(el=>obs.observe(el));
+}
+observe();
+
+// FORMS
+function formSub(){alert('Thank you! 🎉\n\nWe have received your enquiry and will contact you within 24 hours.\n\nFor urgent orders, please WhatsApp us directly.');}
+function nlSub(e){e.preventDefault();alert('Thank you for subscribing! 🎉\nYou\'ll receive our weekly menu and specials.');e.target.reset();}
+</script>
+</body>
+</html>
